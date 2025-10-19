@@ -1,0 +1,690 @@
+[
+  {
+    "Railway": "CR",
+    "Station Code": "CSTM",
+    "Station Name": "CHHATRAPATI Shivaji Terminus",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "KYN",
+    "Station Name": "Kalyan",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "PNVL",
+    "Station Name": "Panvel",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "NK",
+    "Station Name": "Nasik road",
+    "Division": "Bhusawal",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "SUR",
+    "Station Name": "Solapur",
+    "Division": "Solapur",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "MMR",
+    "Station Name": "Manmad",
+    "Division": "Bhusawal",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "GR",
+    "Station Name": "Gulbarga",
+    "Division": "Solapur",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "AK",
+    "Station Name": "Akola",
+    "Division": "Bhusawal",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "JL",
+    "Station Name": "Jalgaon",
+    "Division": "Bhusawal",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "MRJ",
+    "Station Name": "Miraj",
+    "Division": "Pune",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "SNSI",
+    "Station Name": "Sainagar Shirdi",
+    "Division": "Solapur",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "KOP",
+    "Station Name": "Kolhapur",
+    "Division": "Pune",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "BD",
+    "Station Name": "Badnera",
+    "Division": "Bhusawal",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "KNW",
+    "Station Name": "Khandawa",
+    "Division": "Bhusawal",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "KPG",
+    "Station Name": "Kopargaon",
+    "Division": "Solapur",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "DD",
+    "Station Name": "Daud",
+    "Division": "Solapur",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "ANG",
+    "Station Name": "Ahmad nagar",
+    "Division": "Solapur",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "WR",
+    "Station Name": "Wardha",
+    "Division": "Nagpur",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "SEG",
+    "Station Name": "Shegaon",
+    "Division": "Bhusawal",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "AMI",
+    "Station Name": "Amrawati",
+    "Division": "Bhusawal",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "BPQ",
+    "Station Name": "Balharshah",
+    "Division": "Nagpur",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "LNL",
+    "Station Name": "Lonavala",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "CD",
+    "Station Name": "Chandrapur",
+    "Division": "Nagpur",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "LUR",
+    "Station Name": "Latur",
+    "Division": "Solapur",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "BZU",
+    "Station Name": "Betul",
+    "Division": "Nagpur",
+    "State": "Madhya Pradesh"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "BAU",
+    "Station Name": "Burhanpur",
+    "Division": "Bhusawal",
+    "State": "Madhya Pradesh"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "KWV",
+    "Station Name": "Kurduwadi",
+    "Division": "Solapur",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "CSN",
+    "Station Name": "Chalisgaon",
+    "Division": "Bhusawal",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "MKU",
+    "Station Name": "Malkapur",
+    "Division": "Bhusawal",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "SEGM",
+    "Station Name": "Sewagram",
+    "Division": "Nagpur",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "BIRD",
+    "Station Name": "Bhiwandi Road",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "WADI",
+    "Station Name": "Wadi",
+    "Division": "Solapur",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "DI",
+    "Station Name": "Dombivli",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "BUD",
+    "Station Name": "Badlapur",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "GC",
+    "Station Name": "Ghatkopar",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "CLA",
+    "Station Name": "Kurla",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "ABH",
+    "Station Name": "Ambarnath",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "MNKD",
+    "Station Name": "Mankhurd",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "MLND",
+    "Station Name": "Mulund",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "MBQ",
+    "Station Name": "Mumbra",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "BEPR",
+    "Station Name": "Belapur",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "TLA",
+    "Station Name": "Titwala",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "BND",
+    "Station Name": "Bhandup",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "NEU",
+    "Station Name": "Nerul",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "VSH",
+    "Station Name": "Vashi",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "KHAG",
+    "Station Name": "Kharghar",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "GV",
+    "Station Name": "Govandi",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "ULNR",
+    "Station Name": "Ulhasnagar",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "VK",
+    "Station Name": "Vikhroli",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "KLVA",
+    "Station Name": "Kalwa",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "BY",
+    "Station Name": "Byculla",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "SIN",
+    "Station Name": "Sion",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "AIRL",
+    "Station Name": "Airoli",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "KJT",
+    "Station Name": "Karjat",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "CMBR",
+    "Station Name": "Chembur",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "GTBN",
+    "Station Name": "Guru Teg Bahadur Nagar",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "GNSL",
+    "Station Name": "Ghansoli",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "MANR",
+    "Station Name": "Mansarovar",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "CR",
+    "Station Code": "SNCR",
+    "Station Name": "Sanpada",
+    "Division": "Mumbai",
+    "State": "Maharashtra"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "SDAH",
+    "Station Name": "Sealdah",
+    "Division": "Sealdah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "KOAA",
+    "Station Name": "Kolkata Terminal",
+    "Division": "Sealdah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "BGP",
+    "Station Name": "Bhagalpur",
+    "Division": "Malda",
+    "State": "Bihar"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "ASN",
+    "Station Name": "Asansol",
+    "Division": "Asansol",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "BWN",
+    "Station Name": "Barddhaman",
+    "Division": "Howrah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "NH",
+    "Station Name": "Naihati",
+    "Division": "Sealdah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "MLDT",
+    "Station Name": "Malda Town",
+    "Division": "Malda",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "JSME",
+    "Station Name": "Jasidih",
+    "Division": "Asansol",
+    "State": "Jharkhand"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "DGR",
+    "Station Name": "Durgapur",
+    "Division": "Asansol",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "JMP",
+    "Station Name": "Jamalpur",
+    "Division": "Malda",
+    "State": "Bihar"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "RPH",
+    "Station Name": "Rampurhat",
+    "Division": "Howrah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "BDC",
+    "Station Name": "Bandel",
+    "Division": "Howrah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "NFK",
+    "Station Name": "New Farakka",
+    "Division": "Malda",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "MDP",
+    "Station Name": "Madhupur",
+    "Division": "Asansol",
+    "State": "Jharkhand"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "BHP",
+    "Station Name": "Bolpur",
+    "Division": "Howrah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "BPC",
+    "Station Name": "Berhampur Court",
+    "Division": "Sealdah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "SGG",
+    "Station Name": "Sultanganj",
+    "Division": "Malda",
+    "State": "Bihar"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "RNG",
+    "Station Name": "Raniganj",
+    "Division": "Asansol",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "UDL",
+    "Station Name": "Andal",
+    "Division": "Asansol",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "KNJ",
+    "Station Name": "Krishnanagar City",
+    "Division": "Sealdah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "BP",
+    "Station Name": "Barackpur",
+    "Division": "Sealdah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "SPR",
+    "Station Name": "Srirampur",
+    "Division": "Howrah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "DDJ",
+    "Station Name": "Dum Dum",
+    "Division": "Sealdah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "SEP",
+    "Station Name": "Sodepur",
+    "Division": "Sealdah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "BRP",
+    "Station Name": "Baruipur",
+    "Division": "Sealdah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "SRP",
+    "Station Name": "Srirampur",
+    "Division": "Howrah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "RIS",
+    "Station Name": "Rishra",
+    "Division": "Howrah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "KOG",
+    "Station Name": "Konnagar",
+    "Division": "Howrah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "BT",
+    "Station Name": "Barasat",
+    "Division": "Sealdah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "BLH",
+    "Station Name": "Belghoria",
+    "Division": "Sealdah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "SBGR",
+    "Station Name": "Subhasgram",
+    "Division": "Sealdah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "SNR",
+    "Station Name": "Shyamnagar",
+    "Division": "Sealdah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "BNXR",
+    "Station Name": "Bidhannagar",
+    "Division": "Sealdah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "HB",
+    "Station Name": "Habra",
+    "Division": "Sealdah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "MMG",
+    "Station Name": "Madhyamgram",
+    "Division": "Sealdah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "SHE",
+    "Station Name": "Sheoraphuli",
+    "Division": "Howrah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "RHA",
+    "Station Name": "Ranaghat",
+    "Division": "Sealdah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "KDH",
+    "Station Name": "Khardah",
+    "Division": "Sealdah",
+    "State": "West Bengal"
+  },
+  {
+    "Railway": "ER",
+    "Station Code": "CDH",
+    "Station Name": "Chakdah",
+    "Division": "Sealdah",
+    "State": "West Bengal"
+  }
+]
+
+

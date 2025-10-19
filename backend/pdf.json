@@ -1,0 +1,2610 @@
+[
+  {
+    "station_name": "ABU ROAD",
+    "station_code": "ABR"
+  },
+  {
+    "station_name": "ADONI",
+    "station_code": "AD"
+  },
+  {
+    "station_name": "ADRA",
+    "station_code": "ADRA"
+  },
+  {
+    "station_name": "AGARTALA",
+    "station_code": "AGTL"
+  },
+  {
+    "station_name": "AGRA FORT",
+    "station_code": "AF"
+  },
+  {
+    "station_name": "AGRA CANTT.",
+    "station_code": "AGC"
+  },
+  {
+    "station_name": "AHMADNAGAR",
+    "station_code": "ANG"
+  },
+  {
+    "station_name": "AHMEDABAD",
+    "station_code": "ADI"
+  },
+  {
+    "station_name": "AJMER",
+    "station_code": "AII"
+  },
+  {
+    "station_name": "Ajni",
+    "station_code": "AJNI"
+  },
+  {
+    "station_name": "AKOLA",
+    "station_code": "AK"
+  },
+  {
+    "station_name": "ALIGARH",
+    "station_code": "ALJN"
+  },
+  {
+    "station_name": "ALIPURDUAR Jn.",
+    "station_code": "APDJ"
+  },
+  {
+    "station_name": "ALLAHABAD",
+    "station_code": "ALD"
+  },
+  {
+    "station_name": "ALAPPUZHA",
+    "station_code": "ALLP"
+  },
+  {
+    "station_name": "ALNAWAR Jn.",
+    "station_code": "LWR"
+  },
+  {
+    "station_name": "ALUVA",
+    "station_code": "AWY"
+  },
+  {
+    "station_name": "ALWAR",
+    "station_code": "AWR"
+  },
+  {
+    "station_name": "AMALNER",
+    "station_code": "AN"
+  },
+  {
+    "station_name": "AMB ANDAVRA",
+    "station_code": "AADR"
+  },
+  {
+    "station_name": "AMBALA CANTT.",
+    "station_code": "UMB"
+  },
+  {
+    "station_name": "AMRITSAR",
+    "station_code": "ASR"
+  },
+  {
+    "station_name": "ANAKAPALLE",
+    "station_code": "AKP"
+  },
+  {
+    "station_name": "ANAND",
+    "station_code": "ANND"
+  },
+  {
+    "station_name": "ANAND NAGAR",
+    "station_code": "ANDN"
+  },
+  {
+    "station_name": "ANAND VIHar Terminus",
+    "station_code": "ANVT"
+  },
+  {
+    "station_name": "ANANTAPUR",
+    "station_code": "ATP"
+  },
+  {
+    "station_name": "ANGUL",
+    "station_code": "ANGL"
+  },
+  {
+    "station_name": "ANNAVARAM",
+    "station_code": "ANV"
+  },
+  {
+    "station_name": "ARA",
+    "station_code": "ARA"
+  },
+  {
+    "station_name": "ARAKKONAM",
+    "station_code": "AJJ"
+  },
+  {
+    "station_name": "ARSIKERE",
+    "station_code": "ASK"
+  },
+  {
+    "station_name": "ASANSOL",
+    "station_code": "ASN"
+  },
+  {
+    "station_name": "AUNRIHAR",
+    "station_code": "ARJ"
+  },
+  {
+    "station_name": "AURANGABAD",
+    "station_code": "AWB"
+  },
+  {
+    "station_name": "AYODHYA",
+    "station_code": "AY"
+  },
+  {
+    "station_name": "AZAMGARH",
+    "station_code": "AMH"
+  },
+  {
+    "station_name": "AZIMGANJ Jn.",
+    "station_code": "AZ"
+  },
+  {
+    "station_name": "BADARPUR",
+    "station_code": "BPB"
+  },
+  {
+    "station_name": "BADNERA Jn.",
+    "station_code": "BD"
+  },
+  {
+    "station_name": "BAGHPAT ROAD",
+    "station_code": "BPM"
+  },
+  {
+    "station_name": "BAIDYANATHDHAM",
+    "station_code": "BDME"
+  },
+  {
+    "station_name": "BALASORE",
+    "station_code": "BLS"
+  },
+  {
+    "station_name": "BALAGHAT",
+    "station_code": "BTC"
+  },
+  {
+    "station_name": "GAON",
+    "station_code": "BA"
+  },
+  {
+    "station_name": "BALURGHAT",
+    "station_code": "BLGT"
+  },
+  {
+    "station_name": "BALHARSHAH",
+    "station_code": "BPQ"
+  },
+  {
+    "station_name": "BALLIA",
+    "station_code": "BUI"
+  },
+  {
+    "station_name": "BANARHAT",
+    "station_code": "BNQ"
+  },
+  {
+    "station_name": "BANDA Jn.",
+    "station_code": "BNDA"
+  },
+  {
+    "station_name": "BANDEL Jn.",
+    "station_code": "BDC"
+  },
+  {
+    "station_name": "BANDIKUI Jn.",
+    "station_code": "BKI"
+  },
+  {
+    "station_name": "BANGALORE CITY",
+    "station_code": "SBC"
+  },
+  {
+    "station_name": "BANGALORE CANTT.",
+    "station_code": "BNC"
+  },
+  {
+    "station_name": "BANGARAPET",
+    "station_code": "BW"
+  },
+  {
+    "station_name": "BANKURA",
+    "station_code": "BQA"
+  },
+  {
+    "station_name": "BANMANKHI",
+    "station_code": "BNKI"
+  },
+  {
+    "station_name": "BAPATLA",
+    "station_code": "BPP"
+  },
+  {
+    "station_name": "BARABANKI Jn.",
+    "station_code": "BBK"
+  },
+  {
+    "station_name": "BARaBIL",
+    "station_code": "BBN"
+  },
+  {
+    "station_name": "BARAN",
+    "station_code": "BAZ"
+  },
+  {
+    "station_name": "BARAUNI Jn.",
+    "station_code": "BJU"
+  },
+  {
+    "station_name": "BARAUT",
+    "station_code": "BTU"
+  },
+  {
+    "station_name": "BARDDHAMAN Jn.",
+    "station_code": "BWN"
+  },
+  {
+    "station_name": "BAREILLY",
+    "station_code": "BE"
+  },
+  {
+    "station_name": "BARGARH ROAD",
+    "station_code": "BRGA"
+  },
+  {
+    "station_name": "BARHNI",
+    "station_code": "BNY"
+  },
+  {
+    "station_name": "BARKAKANA",
+    "station_code": "BRKA"
+  },
+  {
+    "station_name": "BARMER",
+    "station_code": "BME"
+  },
+  {
+    "station_name": "BAROG",
+    "station_code": "BOF"
+  },
+  {
+    "station_name": "BARSOI",
+    "station_code": "BOE"
+  },
+  {
+    "station_name": "BARWADIH",
+    "station_code": "BRWD"
+  },
+  {
+    "station_name": "BASAR",
+    "station_code": "BSX"
+  },
+  {
+    "station_name": "BASTI",
+    "station_code": "BST"
+  },
+  {
+    "station_name": "BAThINDA Jn.",
+    "station_code": "BTI"
+  },
+  {
+    "station_name": "BAYANA",
+    "station_code": "BXN"
+  },
+  {
+    "station_name": "BEAS",
+    "station_code": "BEAS"
+  },
+  {
+    "station_name": "BEAWAR",
+    "station_code": "BER"
+  },
+  {
+    "station_name": "BELAPUR",
+    "station_code": "BAP"
+  },
+  {
+    "station_name": "BELGAUM",
+    "station_code": "BGM"
+  },
+  {
+    "station_name": "BELLARY Jn.",
+    "station_code": "BAY"
+  },
+  {
+    "station_name": "BETTIAH",
+    "station_code": "BTH"
+  },
+  {
+    "station_name": "BETUL",
+    "station_code": "BZU"
+  },
+  {
+    "station_name": "BHADOHI",
+    "station_code": "BOY"
+  },
+  {
+    "station_name": "BHADRAK",
+    "station_code": "BHC"
+  },
+  {
+    "station_name": "BHAGALPUR",
+    "station_code": "BGP"
+  },
+  {
+    "station_name": "Bhagat Ki Kothi",
+    "station_code": "BGKI"
+  },
+  {
+    "station_name": "BHARATPUR",
+    "station_code": "BTE"
+  },
+  {
+    "station_name": "BHARUCH",
+    "station_code": "BH"
+  },
+  {
+    "station_name": "BHATAPARA",
+    "station_code": "BYT"
+  },
+  {
+    "station_name": "BHATKAL",
+    "station_code": "BTJL"
+  },
+  {
+    "station_name": "BHATNI",
+    "station_code": "BTT"
+  },
+  {
+    "station_name": "BHAWANIPATNA",
+    "station_code": "BWPI"
+  },
+  {
+    "station_name": "BHILWARA",
+    "station_code": "BHL"
+  },
+  {
+    "station_name": "BHIMAVARAM Jn.",
+    "station_code": "BVRM"
+  },
+  {
+    "station_name": "BHIMAVARAM TOWN",
+    "station_code": "BVRT"
+  },
+  {
+    "station_name": "BHIND",
+    "station_code": "BIX"
+  },
+  {
+    "station_name": "BHIWANI",
+    "station_code": "BNW"
+  },
+  {
+    "station_name": "BHOPAL",
+    "station_code": "BPL"
+  },
+  {
+    "station_name": "BHUBANESWAR",
+    "station_code": "BBS"
+  },
+  {
+    "station_name": "BHUJ",
+    "station_code": "BHUJ"
+  },
+  {
+    "station_name": "BHUSAVAL",
+    "station_code": "BSL"
+  },
+  {
+    "station_name": "BIJAPUR",
+    "station_code": "BJP"
+  },
+  {
+    "station_name": "BIJNOR",
+    "station_code": "BJO"
+  },
+  {
+    "station_name": "BIKANER",
+    "station_code": "BKN"
+  },
+  {
+    "station_name": "BILASPUR jn.",
+    "station_code": "BSP"
+  },
+  {
+    "station_name": "BINA",
+    "station_code": "BINA"
+  },
+  {
+    "station_name": "BINNAGURI",
+    "station_code": "BNV"
+  },
+  {
+    "station_name": "BIRUR",
+    "station_code": "RRB"
+  },
+  {
+    "station_name": "BITRAGUNTA",
+    "station_code": "BTTR"
+  },
+  {
+    "station_name": "BOBBILI",
+    "station_code": "VBL"
+  },
+  {
+    "station_name": "BOKARO STEEL CITY",
+    "station_code": "BKSC"
+  },
+  {
+    "station_name": "OLPUR",
+    "station_code": "SHANT"
+  },
+  {
+    "station_name": "BORIVALI",
+    "station_code": "BVI"
+  },
+  {
+    "station_name": "BOTAD",
+    "station_code": "BTD"
+  },
+  {
+    "station_name": "BUDAUN",
+    "station_code": "BEM"
+  },
+  {
+    "station_name": "BURHANPUR",
+    "station_code": "BAU"
+  },
+  {
+    "station_name": "BURHWAL",
+    "station_code": "BUW"
+  },
+  {
+    "station_name": "BUXAR",
+    "station_code": "BXR"
+  },
+  {
+    "station_name": "CANACONA",
+    "station_code": "CNO"
+  },
+  {
+    "station_name": "CHAKIA",
+    "station_code": "CAA"
+  },
+  {
+    "station_name": "CHAKKI BANK",
+    "station_code": "CHKB"
+  },
+  {
+    "station_name": "CHAKRADHARPUR",
+    "station_code": "CKP"
+  },
+  {
+    "station_name": "CHALISGAON",
+    "station_code": "CSN"
+  },
+  {
+    "station_name": "CHAMPA",
+    "station_code": "CPH"
+  },
+  {
+    "station_name": "CHANDAUSI",
+    "station_code": "CH"
+  },
+  {
+    "station_name": "CHANDIGARH",
+    "station_code": "CDG"
+  },
+  {
+    "station_name": "CHANDIL",
+    "station_code": "CNI"
+  },
+  {
+    "station_name": "CHANDRAPUR",
+    "station_code": "CD"
+  },
+  {
+    "station_name": "CHANDRAPURA",
+    "station_code": "CRP"
+  },
+  {
+    "station_name": "CHAPARMUKH",
+    "station_code": "CPK"
+  },
+  {
+    "station_name": "HATRAPUR",
+    "station_code": "CAP"
+  },
+  {
+    "station_name": "CHENGALPATTU Jn.",
+    "station_code": "CGL"
+  },
+  {
+    "station_name": "CHENGANNUR",
+    "station_code": "CNGR"
+  },
+  {
+    "station_name": "CHENNAI CENTRAL",
+    "station_code": "MAS"
+  },
+  {
+    "station_name": "CHENNAI EGMORE",
+    "station_code": "MS"
+  },
+  {
+    "station_name": "CHHAPRA",
+    "station_code": "CPR"
+  },
+  {
+    "station_name": "CHIDAMBARAM",
+    "station_code": "CDM"
+  },
+  {
+    "station_name": "CHIKJAJUR",
+    "station_code": "JRU"
+  },
+  {
+    "station_name": "CHIPLUN",
+    "station_code": "CHI"
+  },
+  {
+    "station_name": "CHIRALA",
+    "station_code": "CLX"
+  },
+  {
+    "station_name": "CHITRAKOOTDHAM KARVI",
+    "station_code": "CKTD"
+  },
+  {
+    "station_name": "CHITTARANJAN",
+    "station_code": "CRJ"
+  },
+  {
+    "station_name": "CHITTAURGARH",
+    "station_code": "COR"
+  },
+  {
+    "station_name": "CHITTOOR",
+    "station_code": "CTO"
+  },
+  {
+    "station_name": "CHOPAN",
+    "station_code": "CPU"
+  },
+  {
+    "station_name": "CHUNAR",
+    "station_code": "CAR"
+  },
+  {
+    "station_name": "CHURU",
+    "station_code": "CUR"
+  },
+  {
+    "station_name": "COIMBATORE Jn.",
+    "station_code": "CBE"
+  },
+  {
+    "station_name": "CUDDALORE PORT",
+    "station_code": "CUPJ"
+  },
+  {
+    "station_name": "CUDDAPAH",
+    "station_code": "HX"
+  },
+  {
+    "station_name": "CUTTACK",
+    "station_code": "CTC"
+  },
+  {
+    "station_name": "DADAR",
+    "station_code": "DR"
+  },
+  {
+    "station_name": "DAHANU ROAD",
+    "station_code": "DRD"
+  },
+  {
+    "station_name": "DAHOD",
+    "station_code": "DHD"
+  },
+  {
+    "station_name": "DALGAON",
+    "station_code": "DLO"
+  },
+  {
+    "station_name": "DALTONGANJ",
+    "station_code": "DTO"
+  },
+  {
+    "station_name": "DALLIRAJHARA",
+    "station_code": "DRZ"
+  },
+  {
+    "station_name": "DAMOH",
+    "station_code": "DMO"
+  },
+  {
+    "station_name": "DANAPUR",
+    "station_code": "DNR"
+  },
+  {
+    "station_name": "DARBHANGA",
+    "station_code": "DBG"
+  },
+  {
+    "station_name": "DAUND",
+    "station_code": "DD"
+  },
+  {
+    "station_name": "DAVANGERE",
+    "station_code": "DVG"
+  },
+  {
+    "station_name": "DEHRADUN",
+    "station_code": "DDN"
+  },
+  {
+    "station_name": "DEHRI-ON-SONE",
+    "station_code": "DOS"
+  },
+  {
+    "station_name": "DELHI",
+    "station_code": "DLI"
+  },
+  {
+    "station_name": "NEW DELHI",
+    "station_code": "NDLS"
+  },
+  {
+    "station_name": "DELHI CANTT.",
+    "station_code": "DEC"
+  },
+  {
+    "station_name": "DELHI SARAI ROHILLA",
+    "station_code": "DEE"
+  },
+  {
+    "station_name": "DELHI SHAHDARA",
+    "station_code": "DSA"
+  },
+  {
+    "station_name": "DEORIASADAR",
+    "station_code": "DEOS"
+  },
+  {
+    "station_name": "DEVLALI",
+    "station_code": "DVL"
+  },
+  {
+    "station_name": "DHAMANGAON",
+    "station_code": "DMN"
+  },
+  {
+    "station_name": "DHANBAD",
+    "station_code": "DHN"
+  },
+  {
+    "station_name": "DHARMABAD",
+    "station_code": "DAB"
+  },
+  {
+    "station_name": "DHARMAPURI",
+    "station_code": "DPJ"
+  },
+  {
+    "station_name": "DHARMAVARAM",
+    "station_code": "DMM"
+  },
+  {
+    "station_name": "DHARWAD",
+    "station_code": "DWR"
+  },
+  {
+    "station_name": "DHASA",
+    "station_code": "DAS"
+  },
+  {
+    "station_name": "DHAULPUR",
+    "station_code": "DHO"
+  },
+  {
+    "station_name": "DHOLA",
+    "station_code": "DLJ"
+  },
+  {
+    "station_name": "DHONE",
+    "station_code": "DHNE"
+  },
+  {
+    "station_name": "DHRANGADHRA",
+    "station_code": "DHG"
+  },
+  {
+    "station_name": "DHURI",
+    "station_code": "DUI"
+  },
+  {
+    "station_name": "DIBRUGARH",
+    "station_code": "DBRG"
+  },
+  {
+    "station_name": "DIBRUGARH TOWN",
+    "station_code": "DBRT"
+  },
+  {
+    "station_name": "DILDARNAGAR",
+    "station_code": "DLN"
+  },
+  {
+    "station_name": "DIMAPUR",
+    "station_code": "DMV"
+  },
+  {
+    "station_name": "DINDIGUL Jn.",
+    "station_code": "DG"
+  },
+  {
+    "station_name": "DONGARGARH",
+    "station_code": "DGG"
+  },
+  {
+    "station_name": "DORNAKAL",
+    "station_code": "DKJ"
+  },
+  {
+    "station_name": "DUNGARPUR",
+    "station_code": "DNRP"
+  },
+  {
+    "station_name": "DURG",
+    "station_code": "DURG"
+  },
+  {
+    "station_name": "DURGAPUR",
+    "station_code": "DGR"
+  },
+  {
+    "station_name": "DWARKA",
+    "station_code": "DWK"
+  },
+  {
+    "station_name": "ELURU",
+    "station_code": "EE"
+  },
+  {
+    "station_name": "ERNAKULAM Jn.",
+    "station_code": "ERS"
+  },
+  {
+    "station_name": "ERNAKULAM TOWN",
+    "station_code": "ERN"
+  },
+  {
+    "station_name": "ERODE",
+    "station_code": "ED"
+  },
+  {
+    "station_name": "ETAWAH",
+    "station_code": "ETW"
+  },
+  {
+    "station_name": "FAIZABAD",
+    "station_code": "FD"
+  },
+  {
+    "station_name": "FARIDABAD",
+    "station_code": "FDB"
+  },
+  {
+    "station_name": "FARRUKHABAD",
+    "station_code": "FBD"
+  },
+  {
+    "station_name": "FATEhABAD CHAND",
+    "station_code": "FTD"
+  },
+  {
+    "station_name": "FATEHPUR",
+    "station_code": "FTP"
+  },
+  {
+    "station_name": "FATUHA",
+    "station_code": "FUT"
+  },
+  {
+    "station_name": "FAZILKA",
+    "station_code": "FKA"
+  },
+  {
+    "station_name": "FIROZABAD",
+    "station_code": "FZD"
+  },
+  {
+    "station_name": "FIROZPUR CITY",
+    "station_code": "FZP"
+  },
+  {
+    "station_name": "FIROZPUR CANTT.",
+    "station_code": "FZR"
+  },
+  {
+    "station_name": "FORBESGANJ",
+    "station_code": "FBG"
+  },
+  {
+    "station_name": "FURKATING",
+    "station_code": "FKG"
+  },
+  {
+    "station_name": "GADAG",
+    "station_code": "GDG"
+  },
+  {
+    "station_name": "GAJRAULA",
+    "station_code": "GJL"
+  },
+  {
+    "station_name": "GANDHIDHAM",
+    "station_code": "GIM"
+  },
+  {
+    "station_name": "GANDHINAGAR",
+    "station_code": "GADJ"
+  },
+  {
+    "station_name": "GANGAPUR CITY",
+    "station_code": "GGC"
+  },
+  {
+    "station_name": "GARWA ROAD",
+    "station_code": "GHD"
+  },
+  {
+    "station_name": "GAYA",
+    "station_code": "GAYA"
+  },
+  {
+    "station_name": "GEVRA ROAD",
+    "station_code": "GAD"
+  },
+  {
+    "station_name": "GHATSILA",
+    "station_code": "GTS"
+  },
+  {
+    "station_name": "GHAZIABAD",
+    "station_code": "GZB"
+  },
+  {
+    "station_name": "GOALPARA TOWN",
+    "station_code": "GLPT"
+  },
+  {
+    "station_name": "GODHRA",
+    "station_code": "GDA"
+  },
+  {
+    "station_name": "GOLA GOKARANNATH",
+    "station_code": "GK"
+  },
+  {
+    "station_name": "GONDA",
+    "station_code": "GD"
+  },
+  {
+    "station_name": "GOOTY",
+    "station_code": "GY"
+  },
+  {
+    "station_name": "GORAKHPUR",
+    "station_code": "GKP"
+  },
+  {
+    "station_name": "GOSsAINGAon HAT",
+    "station_code": "GOGH"
+  },
+  {
+    "station_name": "GUDIVADA",
+    "station_code": "GDV"
+  },
+  {
+    "station_name": "GUDUR",
+    "station_code": "GDR"
+  },
+  {
+    "station_name": "GULBARGA",
+    "station_code": "GR"
+  },
+  {
+    "station_name": "GUNA",
+    "station_code": "GUNA"
+  },
+  {
+    "station_name": "GUNTAKAL",
+    "station_code": "GTL"
+  },
+  {
+    "station_name": "GUNTUR",
+    "station_code": "GNT"
+  },
+  {
+    "station_name": "GUWAHATI",
+    "station_code": "GHY"
+  },
+  {
+    "station_name": "GWALIOR",
+    "station_code": "GWL"
+  },
+  {
+    "station_name": "GYANPUR ROAD",
+    "station_code": "GYN"
+  },
+  {
+    "station_name": "HABIBGANJ",
+    "station_code": "HBJ"
+  },
+  {
+    "station_name": "HAJIPUR",
+    "station_code": "HJP"
+  },
+  {
+    "station_name": "HALDIA",
+    "station_code": "HLZ"
+  },
+  {
+    "station_name": "HALDIBARI",
+    "station_code": "HDB"
+  },
+  {
+    "station_name": "HAMILTONGANJ",
+    "station_code": "HOJ"
+  },
+  {
+    "station_name": "HANUMANGARH",
+    "station_code": "HMH"
+  },
+  {
+    "station_name": "HAPA",
+    "station_code": "HAPA"
+  },
+  {
+    "station_name": "HAPUR",
+    "station_code": "HPU"
+  },
+  {
+    "station_name": "HARDA",
+    "station_code": "HD"
+  },
+  {
+    "station_name": "HARIDWAR",
+    "station_code": "HW"
+  },
+  {
+    "station_name": "HARIHAR",
+    "station_code": "HRR"
+  },
+  {
+    "station_name": "HARPALPUR",
+    "station_code": "HPP"
+  },
+  {
+    "station_name": "HASIMARA",
+    "station_code": "HSA"
+  },
+  {
+    "station_name": "HATIA",
+    "station_code": "HTE"
+  },
+  {
+    "station_name": "HAZUR SAHIB NANDED",
+    "station_code": "NED"
+  },
+  {
+    "station_name": "HILSA",
+    "station_code": "HIL"
+  },
+  {
+    "station_name": "HIMMAT NAGAR",
+    "station_code": "HMT"
+  },
+  {
+    "station_name": "HINDUPUR",
+    "station_code": "HUP"
+  },
+  {
+    "station_name": "HINGOLI",
+    "station_code": "HNL"
+  },
+  {
+    "station_name": "HISAR",
+    "station_code": "HSR"
+  },
+  {
+    "station_name": "HOSHANGABAD",
+    "station_code": "HBD"
+  },
+  {
+    "station_name": "HOSPET",
+    "station_code": "HPT"
+  },
+  {
+    "station_name": "HOSUR",
+    "station_code": "HSRA"
+  },
+  {
+    "station_name": "HOWBAdH",
+    "station_code": "HBG"
+  },
+  {
+    "station_name": "HOWRAH",
+    "station_code": "HWH"
+  },
+  {
+    "station_name": "HUBLI",
+    "station_code": "UBL"
+  },
+  {
+    "station_name": "HYDERABAD",
+    "station_code": "HYB"
+  },
+  {
+    "station_name": "IGATPURI",
+    "station_code": "IGP"
+  },
+  {
+    "station_name": "INDARA",
+    "station_code": "IAA"
+  },
+  {
+    "station_name": "INDORE",
+    "station_code": "INDB"
+  },
+  {
+    "station_name": "ISLAMPUR",
+    "station_code": "IPR"
+  },
+  {
+    "station_name": "ITARSI",
+    "station_code": "ET"
+  },
+  {
+    "station_name": "JABALPUR",
+    "station_code": "JBP"
+  },
+  {
+    "station_name": "JAIPUR",
+    "station_code": "JP"
+  },
+  {
+    "station_name": "JAISALMER",
+    "station_code": "JSM"
+  },
+  {
+    "station_name": "JAJPUR KEONJHAR ROAD",
+    "station_code": "JJKR"
+  },
+  {
+    "station_name": "JAKHAL",
+    "station_code": "JHL"
+  },
+  {
+    "station_name": "JALAMB",
+    "station_code": "JM"
+  },
+  {
+    "station_name": "JALANDHAR CANTT.",
+    "station_code": "JRC"
+  },
+  {
+    "station_name": "JALANDHAR CITY",
+    "station_code": "JUC"
+  },
+  {
+    "station_name": "JALGAON",
+    "station_code": "JL"
+  },
+  {
+    "station_name": "JALPAIGURI",
+    "station_code": "JPG"
+  },
+  {
+    "station_name": "JAMALPUR",
+    "station_code": "JMP"
+  },
+  {
+    "station_name": "JAMMU TAWI",
+    "station_code": "JAT"
+  },
+  {
+    "station_name": "JAMNAGAR",
+    "station_code": "JAM"
+  },
+  {
+    "station_name": "JANGHAI",
+    "station_code": "JNH"
+  },
+  {
+    "station_name": "JASIDIH",
+    "station_code": "JSME"
+  },
+  {
+    "station_name": "JAUNPUR Jn.",
+    "station_code": "JNU"
+  },
+  {
+    "station_name": "JAYNAGAR",
+    "station_code": "JYG"
+  },
+  {
+    "station_name": "JETALSAR",
+    "station_code": "JLR"
+  },
+  {
+    "station_name": "JHAJHA",
+    "station_code": "JAJ"
+  },
+  {
+    "station_name": "JHANSI",
+    "station_code": "JHS"
+  },
+  {
+    "station_name": "JHARGRAM",
+    "station_code": "JGM"
+  },
+  {
+    "station_name": "JHARSUGUDA",
+    "station_code": "JSG"
+  },
+  {
+    "station_name": "JIND",
+    "station_code": "JIND"
+  },
+  {
+    "station_name": "JODHPUR",
+    "station_code": "JU"
+  },
+  {
+    "station_name": "JOLARPETTAI",
+    "station_code": "JTJ"
+  },
+  {
+    "station_name": "JORHAT",
+    "station_code": "JT"
+  },
+  {
+    "station_name": "JUNAGARH Jn.",
+    "station_code": "JND"
+  },
+  {
+    "station_name": "KACHEGUDA",
+    "station_code": "KCG"
+  },
+  {
+    "station_name": "KAKINADA PORT",
+    "station_code": "COA"
+  },
+  {
+    "station_name": "KALCHINI",
+    "station_code": "KCF"
+  },
+  {
+    "station_name": "KALKA",
+    "station_code": "KLK"
+  },
+  {
+    "station_name": "KALOL",
+    "station_code": "KLL"
+  },
+  {
+    "station_name": "KALYAN",
+    "station_code": "KYN"
+  },
+  {
+    "station_name": "KAMAKHYA",
+    "station_code": "KYQ"
+  },
+  {
+    "station_name": "KANCHIPURAM",
+    "station_code": "CJ"
+  },
+  {
+    "station_name": "KANDHLA",
+    "station_code": "KQL"
+  },
+  {
+    "station_name": "KANNIYAKUMARI",
+    "station_code": "CAPE"
+  },
+  {
+    "station_name": "KANNUR",
+    "station_code": "CAN"
+  },
+  {
+    "station_name": "KANPUR CENTRAL",
+    "station_code": "CNB"
+  },
+  {
+    "station_name": "KANPUR ANWARGANJ",
+    "station_code": "CPA"
+  },
+  {
+    "station_name": "KAPTANGANJ",
+    "station_code": "CPJ"
+  },
+  {
+    "station_name": "KARAIKKUDI Jn.",
+    "station_code": "KKDI"
+  },
+  {
+    "station_name": "KARNAL",
+    "station_code": "KUN"
+  },
+  {
+    "station_name": "KARUR",
+    "station_code": "KRR"
+  },
+  {
+    "station_name": "KARWAR",
+    "station_code": "KAWR"
+  },
+  {
+    "station_name": "KASARaGOD",
+    "station_code": "KGQ"
+  },
+  {
+    "station_name": "KASGANJ",
+    "station_code": "KSJ"
+  },
+  {
+    "station_name": "KATHGODAM",
+    "station_code": "KGM"
+  },
+  {
+    "station_name": "KATIHAR",
+    "station_code": "KIR"
+  },
+  {
+    "station_name": "KATNI",
+    "station_code": "KTE"
+  },
+  {
+    "station_name": "KATNI MURWARA",
+    "station_code": "KMZ"
+  },
+  {
+    "station_name": "KATPADI",
+    "station_code": "KPD"
+  },
+  {
+    "station_name": "KATWA",
+    "station_code": "KWAE"
+  },
+  {
+    "station_name": "KAZIPET",
+    "station_code": "KZJ"
+  },
+  {
+    "station_name": "KENDUJHARGARH",
+    "station_code": "KDJR"
+  },
+  {
+    "station_name": "KHAGARIA",
+    "station_code": "KGG"
+  },
+  {
+    "station_name": "KHALILABAD",
+    "station_code": "KLD"
+  },
+  {
+    "station_name": "KHAMMAM",
+    "station_code": "KMT"
+  },
+  {
+    "station_name": "KHANDWA",
+    "station_code": "KNW"
+  },
+  {
+    "station_name": "KHARAGPUR",
+    "station_code": "KGP"
+  },
+  {
+    "station_name": "KHEKRA",
+    "station_code": "KEX"
+  },
+  {
+    "station_name": "KHURDA ROAD",
+    "station_code": "KUR"
+  },
+  {
+    "station_name": "KHURJA",
+    "station_code": "KRJ"
+  },
+  {
+    "station_name": "KISHANGANJ",
+    "station_code": "KNE"
+  },
+  {
+    "station_name": "KISHANGARH",
+    "station_code": "KSG"
+  },
+  {
+    "station_name": "KIUL",
+    "station_code": "KIUL"
+  },
+  {
+    "station_name": "KOCHUVELI",
+    "station_code": "KCVL"
+  },
+  {
+    "station_name": "KODAIKANAL ROAD",
+    "station_code": "KQN"
+  },
+  {
+    "station_name": "KOPERGAON",
+    "station_code": "KPG"
+  },
+  {
+    "station_name": "KORAPUT",
+    "station_code": "KRPU"
+  },
+  {
+    "station_name": "KORBA",
+    "station_code": "KRBA"
+  },
+  {
+    "station_name": "KOTA",
+    "station_code": "KOTA"
+  },
+  {
+    "station_name": "KOTDWARA",
+    "station_code": "KTW"
+  },
+  {
+    "station_name": "KOT KAPURA",
+    "station_code": "KKP"
+  },
+  {
+    "station_name": "KOTTAYAM",
+    "station_code": "KTYM"
+  },
+  {
+    "station_name": "KOZHIKODE",
+    "station_code": "CLT"
+  },
+  {
+    "station_name": "KRISHNANAGAR CITY",
+    "station_code": "KNJ"
+  },
+  {
+    "station_name": "KRISHNARAJAPURAM",
+    "station_code": "KJM"
+  },
+  {
+    "station_name": "KUMBAKONAM",
+    "station_code": "KMU"
+  },
+  {
+    "station_name": "KUNDAPURA",
+    "station_code": "KUDA"
+  },
+  {
+    "station_name": "KURDUWADI",
+    "station_code": "KWV"
+  },
+  {
+    "station_name": "KURNOOL TOWN",
+    "station_code": "KRNT"
+  },
+  {
+    "station_name": "KURUKSHETRA",
+    "station_code": "KKDE"
+  },
+  {
+    "station_name": "LAKHIMPUR",
+    "station_code": "LMP"
+  },
+  {
+    "station_name": "LAKSAR",
+    "station_code": "LRJ"
+  },
+  {
+    "station_name": "LALGARH",
+    "station_code": "LGH"
+  },
+  {
+    "station_name": "LALGOLA",
+    "station_code": "LGL"
+  },
+  {
+    "station_name": "LALITPUR",
+    "station_code": "LAR"
+  },
+  {
+    "station_name": "LALKUAN JN.",
+    "station_code": "LKU"
+  },
+  {
+    "station_name": "LATUR",
+    "station_code": "LUR"
+  },
+  {
+    "station_name": "LEDO",
+    "station_code": "LEDO"
+  },
+  {
+    "station_name": "LOHARU",
+    "station_code": "LHU"
+  },
+  {
+    "station_name": "LOKMANYA",
+    "station_code": "TILAK"
+  },
+  {
+    "station_name": "LONAVLA",
+    "station_code": "LNL"
+  },
+  {
+    "station_name": "LONDA",
+    "station_code": "LD"
+  },
+  {
+    "station_name": "LOWER HALFLONG",
+    "station_code": "LFG"
+  },
+  {
+    "station_name": "LUCKNOW",
+    "station_code": "LJN"
+  },
+  {
+    "station_name": "LUDHIANA",
+    "station_code": "LDH"
+  },
+  {
+    "station_name": "LUMDING",
+    "station_code": "LMG"
+  },
+  {
+    "station_name": "LUNI",
+    "station_code": "LUNI"
+  },
+  {
+    "station_name": "MACHILIPATNAM",
+    "station_code": "MTM"
+  },
+  {
+    "station_name": "MADARIHAT",
+    "station_code": "MDT"
+  },
+  {
+    "station_name": "MADDUR",
+    "station_code": "MAD"
+  },
+  {
+    "station_name": "MADHUBANI",
+    "station_code": "MBI"
+  },
+  {
+    "station_name": "MADHUPUR",
+    "station_code": "MDP"
+  },
+  {
+    "station_name": "MADURAI Jn.",
+    "station_code": "MDU"
+  },
+  {
+    "station_name": "MAHBUBNAGAR",
+    "station_code": "MBNR"
+  },
+  {
+    "station_name": "MAHESANA",
+    "station_code": "MSH"
+  },
+  {
+    "station_name": "MAHOBA",
+    "station_code": "MBA"
+  },
+  {
+    "station_name": "MAILANI",
+    "station_code": "MLN"
+  },
+  {
+    "station_name": "MAKSI",
+    "station_code": "MKC"
+  },
+  {
+    "station_name": "MALDA TOWN",
+    "station_code": "MLDT"
+  },
+  {
+    "station_name": "MANAMADURAI",
+    "station_code": "MNM"
+  },
+  {
+    "station_name": "MANDUADIH",
+    "station_code": "MUV"
+  },
+  {
+    "station_name": "MANGALORE CENTRAL",
+    "station_code": "MAQ"
+  },
+  {
+    "station_name": "MANGALORE JN.",
+    "station_code": "MAJN"
+  },
+  {
+    "station_name": "MANIKPUR",
+    "station_code": "MKP"
+  },
+  {
+    "station_name": "MANKAPUR",
+    "station_code": "MUR"
+  },
+  {
+    "station_name": "MANMAD",
+    "station_code": "MMR"
+  },
+  {
+    "station_name": "Mannargudi",
+    "station_code": "MQ"
+  },
+  {
+    "station_name": "MANSI",
+    "station_code": "MNE"
+  },
+  {
+    "station_name": "MARIANI",
+    "station_code": "MXN"
+  },
+  {
+    "station_name": "MARWAR Jn.",
+    "station_code": "MJ"
+  },
+  {
+    "station_name": "MATHURA",
+    "station_code": "MTJ"
+  },
+  {
+    "station_name": "MAU",
+    "station_code": "MAU"
+  },
+  {
+    "station_name": "MAYILADUTURAI Jn.",
+    "station_code": "MV"
+  },
+  {
+    "station_name": "MEERUT CITY",
+    "station_code": "MTC"
+  },
+  {
+    "station_name": "MERTA ROAD",
+    "station_code": "MTD"
+  },
+  {
+    "station_name": "METTUPALAYAM",
+    "station_code": "MTP"
+  },
+  {
+    "station_name": "MIDNAPore",
+    "station_code": "MDN"
+  },
+  {
+    "station_name": "MIRAJ",
+    "station_code": "MRJ"
+  },
+  {
+    "station_name": "MIRYALAGUDA",
+    "station_code": "MRGA"
+  },
+  {
+    "station_name": "MIRZAPUR",
+    "station_code": "MZP"
+  },
+  {
+    "station_name": "MOGA",
+    "station_code": "MOF"
+  },
+  {
+    "station_name": "PUDUKOTTAI",
+    "station_code": "PDKT"
+  },
+  {
+    "station_name": "PULGAON",
+    "station_code": "PLO"
+  },
+  {
+    "station_name": "PUNE Jn.",
+    "station_code": "PUNE"
+  },
+  {
+    "station_name": "PURANPUR",
+    "station_code": "PP"
+  },
+  {
+    "station_name": "PURI",
+    "station_code": "PURI"
+  },
+  {
+    "station_name": "PURNA",
+    "station_code": "PAU"
+  },
+  {
+    "station_name": "PURNIA",
+    "station_code": "PRNA"
+  },
+  {
+    "station_name": "PURULIA",
+    "station_code": "PRR"
+  },
+  {
+    "station_name": "RADHIKAPUR",
+    "station_code": "RDP"
+  },
+  {
+    "station_name": "RAE BARELI",
+    "station_code": "RBL"
+  },
+  {
+    "station_name": "RAICHUR",
+    "station_code": "RC"
+  },
+  {
+    "station_name": "RAIGARH",
+    "station_code": "RIG"
+  },
+  {
+    "station_name": "RAJAHMUNDRY",
+    "station_code": "RJY"
+  },
+  {
+    "station_name": "RAJA-KA-SAHASPUR",
+    "station_code": "RJK"
+  },
+  {
+    "station_name": "RAJA-KI-MANDI",
+    "station_code": "RKM"
+  },
+  {
+    "station_name": "RAJENDRANAGAR",
+    "station_code": "RJQ"
+  },
+  {
+    "station_name": "RAJGIR",
+    "station_code": "RGD"
+  },
+  {
+    "station_name": "RAJKOT",
+    "station_code": "RJT"
+  },
+  {
+    "station_name": "RAJNANDGAON",
+    "station_code": "RJN"
+  },
+  {
+    "station_name": "RAJPURA",
+    "station_code": "RPJ"
+  },
+  {
+    "station_name": "RAMAGUNDAM",
+    "station_code": "RDM"
+  },
+  {
+    "station_name": "RAMANATHAPURAM",
+    "station_code": "RMD"
+  },
+  {
+    "station_name": "RAMESWARAM",
+    "station_code": "RMM"
+  },
+  {
+    "station_name": "RAMNAGAR",
+    "station_code": "RMR"
+  },
+  {
+    "station_name": "RAMPUR JN.",
+    "station_code": "RMU"
+  },
+  {
+    "station_name": "RAMPURHAT",
+    "station_code": "RPH"
+  },
+  {
+    "station_name": "RANAGHAT",
+    "station_code": "RHA"
+  },
+  {
+    "station_name": "RANCHI",
+    "station_code": "RNC"
+  },
+  {
+    "station_name": "RANGAPARA NORTH",
+    "station_code": "RPAN"
+  },
+  {
+    "station_name": "RANGIYA",
+    "station_code": "RNY"
+  },
+  {
+    "station_name": "RANINAGAR",
+    "station_code": "ROJ"
+  },
+  {
+    "station_name": "RATANGARH",
+    "station_code": "RTGH"
+  },
+  {
+    "station_name": "RATLAM",
+    "station_code": "RTM"
+  },
+  {
+    "station_name": "RATNAGIRI",
+    "station_code": "RN"
+  },
+  {
+    "station_name": "RAWATGANJ",
+    "station_code": "RJ"
+  },
+  {
+    "station_name": "RAXAUL",
+    "station_code": "RXL"
+  },
+  {
+    "station_name": "RAYAGADA",
+    "station_code": "RGDA"
+  },
+  {
+    "station_name": "RENIGUNTA",
+    "station_code": "RU"
+  },
+  {
+    "station_name": "REWA",
+    "station_code": "REWA"
+  },
+  {
+    "station_name": "REWARI",
+    "station_code": "RE"
+  },
+  {
+    "station_name": "RINGUS",
+    "station_code": "RGS"
+  },
+  {
+    "station_name": "ROHTAK",
+    "station_code": "ROK"
+  },
+  {
+    "station_name": "ROORKEE",
+    "station_code": "RK"
+  },
+  {
+    "station_name": "ROURKELA",
+    "station_code": "ROU"
+  },
+  {
+    "station_name": "SADULPUR",
+    "station_code": "SDLP"
+  },
+  {
+    "station_name": "SAGAR jambagaru",
+    "station_code": "SRF"
+  },
+  {
+    "station_name": "SAGAULI",
+    "station_code": "SGL"
+  },
+  {
+    "station_name": "SAGOUR",
+    "station_code": "SGO"
+  },
+  {
+    "station_name": "SAHARANPUR",
+    "station_code": "SRE"
+  },
+  {
+    "station_name": "SAHARSA",
+    "station_code": "SHC"
+  },
+  {
+    "station_name": "SAHIBGANJ",
+    "station_code": "SBG"
+  },
+  {
+    "station_name": "SAI NAGAR SHIRDI",
+    "station_code": "SNSI"
+  },
+  {
+    "station_name": "SALEM",
+    "station_code": "SA"
+  },
+  {
+    "station_name": "SALEMPUR",
+    "station_code": "SRU"
+  },
+  {
+    "station_name": "SAMALKOT",
+    "station_code": "SLO"
+  },
+  {
+    "station_name": "SAMASTIPUR",
+    "station_code": "SPJ"
+  },
+  {
+    "station_name": "SAMBALPUR",
+    "station_code": "SBP"
+  },
+  {
+    "station_name": "SAMBALPUR CITY",
+    "station_code": "SBPY"
+  },
+  {
+    "station_name": "SAMDARI",
+    "station_code": "SMR"
+  },
+  {
+    "station_name": "SAMUKTALA road",
+    "station_code": "AMTA"
+  },
+  {
+    "station_name": "SANGLI",
+    "station_code": "SLI"
+  },
+  {
+    "station_name": "SARNATH",
+    "station_code": "SRNT"
+  },
+  {
+    "station_name": "SATARA",
+    "station_code": "STR"
+  },
+  {
+    "station_name": "SATNA",
+    "station_code": "STA"
+  },
+  {
+    "station_name": "SATTENAPALLE",
+    "station_code": "SAP"
+  },
+  {
+    "station_name": "SAWAIMADHOPUR",
+    "station_code": "SWM"
+  },
+  {
+    "station_name": "SAWANTWADI ROAD",
+    "station_code": "SWV"
+  },
+  {
+    "station_name": "SEALDAH",
+    "station_code": "SDAH"
+  },
+  {
+    "station_name": "SECUNDERABAD",
+    "station_code": "SC"
+  },
+  {
+    "station_name": "SENGOTTAI",
+    "station_code": "SCT"
+  },
+  {
+    "station_name": "SEWAGRAM",
+    "station_code": "SEGM"
+  },
+  {
+    "station_name": "SHAHABAD",
+    "station_code": "SDB"
+  },
+  {
+    "station_name": "SHAHGANJ",
+    "station_code": "SHG"
+  },
+  {
+    "station_name": "SHAHJAHANPUR",
+    "station_code": "SPN"
+  },
+  {
+    "station_name": "SHAHPUR PATOREE",
+    "station_code": "SPP"
+  },
+  {
+    "station_name": "SHAKTINAGAR",
+    "station_code": "SKTN"
+  },
+  {
+    "station_name": "SHALIMAR",
+    "station_code": "SHM"
+  },
+  {
+    "station_name": "SHAMGARH",
+    "station_code": "SGZ"
+  },
+  {
+    "station_name": "SHAMLI",
+    "station_code": "SM"
+  },
+  {
+    "station_name": "SHIKOHABAD",
+    "station_code": "SKB"
+  },
+  {
+    "station_name": "SHIMLA",
+    "station_code": "SML"
+  },
+  {
+    "station_name": "SHIMOGA TOWN",
+    "station_code": "SMET"
+  },
+  {
+    "station_name": "SHIVPURI",
+    "station_code": "SVPI"
+  },
+  {
+    "station_name": "SHORANUR JN.",
+    "station_code": "SRR"
+  },
+  {
+    "station_name": "SHRI MAHABIRJI",
+    "station_code": "SMBJ"
+  },
+  {
+    "station_name": "SIHOR gujarat",
+    "station_code": "SOJN"
+  },
+  {
+    "station_name": "SIKAR",
+    "station_code": "SIKR"
+  },
+  {
+    "station_name": "MORADABAD",
+    "station_code": "MB"
+  },
+  {
+    "station_name": "MOTIHARI",
+    "station_code": "MKI"
+  },
+  {
+    "station_name": "MUDKHED",
+    "station_code": "MUE"
+  },
+  {
+    "station_name": "MUGHALSARAI",
+    "station_code": "MGS"
+  },
+  {
+    "station_name": "MUMBAI CENTRAL",
+    "station_code": "BCT"
+  },
+  {
+    "station_name": "MUMBAI CST",
+    "station_code": "CSTM"
+  },
+  {
+    "station_name": "MURI",
+    "station_code": "MURI"
+  },
+  {
+    "station_name": "MURKeONGSELEK",
+    "station_code": "MZS"
+  },
+  {
+    "station_name": "MURTAJAPUR",
+    "station_code": "MZR"
+  },
+  {
+    "station_name": "MUZAFFAR NAGAR",
+    "station_code": "MOZ"
+  },
+  {
+    "station_name": "MUZAFFARPUR",
+    "station_code": "MFP"
+  },
+  {
+    "station_name": "MYSORE",
+    "station_code": "MYS"
+  },
+  {
+    "station_name": "NADIAD",
+    "station_code": "ND"
+  },
+  {
+    "station_name": "NADIKUDi",
+    "station_code": "NDKD"
+  },
+  {
+    "station_name": "NAGARSOL",
+    "station_code": "NSL"
+  },
+  {
+    "station_name": "NAGBHIR",
+    "station_code": "NAB"
+  },
+  {
+    "station_name": "NAGDA",
+    "station_code": "NAD"
+  },
+  {
+    "station_name": "NAGERCOIL Jn.",
+    "station_code": "NCJ"
+  },
+  {
+    "station_name": "NAGORE",
+    "station_code": "NCR"
+  },
+  {
+    "station_name": "NAGPUR",
+    "station_code": "NGP"
+  },
+  {
+    "station_name": "NAINPUR",
+    "station_code": "NIR"
+  },
+  {
+    "station_name": "NAJIBABAD",
+    "station_code": "NBD"
+  },
+  {
+    "station_name": "NALANDA",
+    "station_code": "NLD"
+  },
+  {
+    "station_name": "NALGONDA",
+    "station_code": "NLDA"
+  },
+  {
+    "station_name": "NANDALUR",
+    "station_code": "NRE"
+  },
+  {
+    "station_name": "NANDGAON",
+    "station_code": "NGN"
+  },
+  {
+    "station_name": "NANDURBAR",
+    "station_code": "NDB"
+  },
+  {
+    "station_name": "NANDYAL",
+    "station_code": "NDL"
+  },
+  {
+    "station_name": "NANGAL DAM",
+    "station_code": "NLDM"
+  },
+  {
+    "station_name": "NARKATIAGANJ",
+    "station_code": "NKE"
+  },
+  {
+    "station_name": "NARASAPUR",
+    "station_code": "NS"
+  },
+  {
+    "station_name": "NARSINGPUR",
+    "station_code": "NU"
+  },
+  {
+    "station_name": "NARWANA",
+    "station_code": "NRW"
+  },
+  {
+    "station_name": "NASIK ROAD",
+    "station_code": "NK"
+  },
+  {
+    "station_name": "NAUGARH",
+    "station_code": "NUH"
+  },
+  {
+    "station_name": "NELLORE",
+    "station_code": "NLR"
+  },
+  {
+    "station_name": "NEW ALIPURDUAR",
+    "station_code": "NOQ"
+  },
+  {
+    "station_name": "NEW BONGAIGAON",
+    "station_code": "NBQ"
+  },
+  {
+    "station_name": "NEW COOCHBEHAR",
+    "station_code": "NCB"
+  },
+  {
+    "station_name": "NEW DELHI",
+    "station_code": "NDLS"
+  },
+  {
+    "station_name": "NEW FARAKKA",
+    "station_code": "NFK"
+  },
+  {
+    "station_name": "NEW JALPAIGURI",
+    "station_code": "NJP"
+  },
+  {
+    "station_name": "NEWMAL Jn.",
+    "station_code": "NMZ"
+  },
+  {
+    "station_name": "NEW TINSUKIA",
+    "station_code": "NTSK"
+  },
+  {
+    "station_name": "NIDADAVOLU",
+    "station_code": "NDD"
+  },
+  {
+    "station_name": "Nidamangalam",
+    "station_code": "NMJ"
+  },
+  {
+    "station_name": "NIDUBROLU",
+    "station_code": "NDO"
+  },
+  {
+    "station_name": "NIMACH",
+    "station_code": "NMH"
+  },
+  {
+    "station_name": "NIZAMABAD",
+    "station_code": "NZB"
+  },
+  {
+    "station_name": "NIZAMUDDIN",
+    "station_code": "NZM"
+  },
+  {
+    "station_name": "NOLI",
+    "station_code": "NOLI"
+  },
+  {
+    "station_name": "NORTH LAKHIMPUR",
+    "station_code": "NLP"
+  },
+  {
+    "station_name": "OKHA",
+    "station_code": "OKHA"
+  },
+  {
+    "station_name": "ONGOLE",
+    "station_code": "OGL"
+  },
+  {
+    "station_name": "ORAI",
+    "station_code": "ORAI"
+  },
+  {
+    "station_name": "PACHORA",
+    "station_code": "PC"
+  },
+  {
+    "station_name": "Palani",
+    "station_code": "PLNI"
+  },
+  {
+    "station_name": "PALANPUR",
+    "station_code": "PNU"
+  },
+  {
+    "station_name": "PALASA",
+    "station_code": "PSA"
+  },
+  {
+    "station_name": "PALakkad",
+    "station_code": "PGT"
+  },
+  {
+    "station_name": "PALakkad TOWN",
+    "station_code": "PGTN"
+  },
+  {
+    "station_name": "PALIAKALAN",
+    "station_code": "PLK"
+  },
+  {
+    "station_name": "PANDHARAPUR",
+    "station_code": "PVR"
+  },
+  {
+    "station_name": "PANIPAT",
+    "station_code": "PNP"
+  },
+  {
+    "station_name": "ARADEEP",
+    "station_code": "PRDP"
+  },
+  {
+    "station_name": "PARASNATH",
+    "station_code": "PNME"
+  },
+  {
+    "station_name": "PANVEL",
+    "station_code": "PNVL"
+  },
+  {
+    "station_name": "PARBHANI",
+    "station_code": "PBN"
+  },
+  {
+    "station_name": "ARVATIPURAM TOWN",
+    "station_code": "PVPT"
+  },
+  {
+    "station_name": "PATHANKOT",
+    "station_code": "PTK"
+  },
+  {
+    "station_name": "PATIALA",
+    "station_code": "PTA"
+  },
+  {
+    "station_name": "PATNA",
+    "station_code": "PNBE"
+  },
+  {
+    "station_name": "PATNA SAHIB",
+    "station_code": "PNC"
+  },
+  {
+    "station_name": "PHALODI",
+    "station_code": "PLC"
+  },
+  {
+    "station_name": "PHAPHAMAU",
+    "station_code": "PFM"
+  },
+  {
+    "station_name": "PHULERA",
+    "station_code": "FL"
+  },
+  {
+    "station_name": "PILIBHIT",
+    "station_code": "PBE"
+  },
+  {
+    "station_name": "PIPARIYA",
+    "station_code": "PPI"
+  },
+  {
+    "station_name": "PODANUR",
+    "station_code": "PTJ"
+  },
+  {
+    "station_name": "PORBANDAR",
+    "station_code": "PBR"
+  },
+  {
+    "station_name": "PRATAPGARH",
+    "station_code": "PBH"
+  },
+  {
+    "station_name": "SILCHAR",
+    "station_code": "SCL"
+  },
+  {
+    "station_name": "SILGHAT",
+    "station_code": "SHTT"
+  },
+  {
+    "station_name": "SILIGURI",
+    "station_code": "SGUJ"
+  },
+  {
+    "station_name": "SILIGURI TOWN",
+    "station_code": "SG"
+  },
+  {
+    "station_name": "SIMALuGURI SLGR SINGRAULI",
+    "station_code": "SGRL"
+  },
+  {
+    "station_name": "SIRPUR KAGAZNAGAR",
+    "station_code": "SKZR"
+  },
+  {
+    "station_name": "SIRSA",
+    "station_code": "SSA"
+  },
+  {
+    "station_name": "SISWA BAZAR",
+    "station_code": "SBZ"
+  },
+  {
+    "station_name": "SITAMARHI",
+    "station_code": "SMI"
+  },
+  {
+    "station_name": "SITAPUR city",
+    "station_code": "SPC"
+  },
+  {
+    "station_name": "SITAPUR CANTT.",
+    "station_code": "SCC"
+  },
+  {
+    "station_name": "SIURI",
+    "station_code": "SURI"
+  },
+  {
+    "station_name": "SIWAN",
+    "station_code": "SV"
+  },
+  {
+    "station_name": "SOJAT ROAD",
+    "station_code": "SOD"
+  },
+  {
+    "station_name": "SOLAN",
+    "station_code": "SOL"
+  },
+  {
+    "station_name": "SOLAPUR",
+    "station_code": "SUR"
+  },
+  {
+    "station_name": "SOMNATH",
+    "station_code": "SMNH"
+  },
+  {
+    "station_name": "SOMPETA",
+    "station_code": "SPT"
+  },
+  {
+    "station_name": "SONPUR",
+    "station_code": "SEE"
+  },
+  {
+    "station_name": "SRI CHHATRAPATI SHAHU",
+    "station_code": "MAHAR"
+  },
+  {
+    "station_name": "SRI DUNGARgARH",
+    "station_code": "SD"
+  },
+  {
+    "station_name": "SRIGANGA NAGAR",
+    "station_code": "SGN"
+  },
+  {
+    "station_name": "SRIKAKULAM ROAD",
+    "station_code": "CHE"
+  },
+  {
+    "station_name": "SRI SAThYASAI PRASHANTI NILAYAM",
+    "station_code": "SSPN"
+  },
+  {
+    "station_name": "SULTANPUR",
+    "station_code": "SLN"
+  },
+  {
+    "station_name": "SURAT",
+    "station_code": "ST"
+  },
+  {
+    "station_name": "SURATGARH",
+    "station_code": "SOG"
+  },
+  {
+    "station_name": "SURENDRA NAGAR",
+    "station_code": "SUNR"
+  },
+  {
+    "station_name": "TADEPALLIGUDEM",
+    "station_code": "TDD"
+  },
+  {
+    "station_name": "TAMBARAM",
+    "station_code": "TBM"
+  },
+  {
+    "station_name": "TATANAGAR",
+    "station_code": "TATA"
+  },
+  {
+    "station_name": "Thalassery",
+    "station_code": "TLY"
+  },
+  {
+    "station_name": "TENALI",
+    "station_code": "TEL"
+  },
+  {
+    "station_name": "TENKASI",
+    "station_code": "TS"
+  },
+  {
+    "station_name": "TEZPUR",
+    "station_code": "TZTB"
+  },
+  {
+    "station_name": "THANJAVUR",
+    "station_code": "TJ"
+  },
+  {
+    "station_name": "THIRUVARUR.",
+    "station_code": "TVR"
+  },
+  {
+    "station_name": "TIRUchchirappalli Jn.",
+    "station_code": "TPJ"
+  },
+  {
+    "station_name": "TIRUNELVELI",
+    "station_code": "TEN"
+  },
+  {
+    "station_name": "TIRUPATI",
+    "station_code": "TPTY"
+  },
+  {
+    "station_name": "TIRUR",
+    "station_code": "TIR"
+  },
+  {
+    "station_name": "TITLAGARH",
+    "station_code": "TIG"
+  },
+  {
+    "station_name": "Thrisur",
+    "station_code": "TCR"
+  },
+  {
+    "station_name": "Thiruvananthapuram",
+    "station_code": "TVC"
+  },
+  {
+    "station_name": "TUMSAR ROAD",
+    "station_code": "TMR"
+  },
+  {
+    "station_name": "TUNDLA",
+    "station_code": "TDL"
+  },
+  {
+    "station_name": "TUNI",
+    "station_code": "TUNI"
+  },
+  {
+    "station_name": "TUTICORIN",
+    "station_code": "TN"
+  },
+  {
+    "station_name": "UDAIPUR CITY",
+    "station_code": "UDZ"
+  },
+  {
+    "station_name": "UDHAMPUR",
+    "station_code": "UHP"
+  },
+  {
+    "station_name": "UDHNA",
+    "station_code": "UDN"
+  },
+  {
+    "station_name": "UDUPI",
+    "station_code": "UD"
+  },
+  {
+    "station_name": "UJJAIN",
+    "station_code": "UJN"
+  },
+  {
+    "station_name": "UNA",
+    "station_code": "UNA"
+  },
+  {
+    "station_name": "UNCHAHAR",
+    "station_code": "UCR"
+  },
+  {
+    "station_name": "UNNAO",
+    "station_code": "ON"
+  },
+  {
+    "station_name": "VADAKARA",
+    "station_code": "BDJ"
+  },
+  {
+    "station_name": "VADODARA",
+    "station_code": "BRC"
+  },
+  {
+    "station_name": "VALSAD",
+    "station_code": "BL"
+  },
+  {
+    "station_name": "VANCHI MANIYACHCHI Jn.",
+    "station_code": "MEJ"
+  },
+  {
+    "station_name": "VARANASI",
+    "station_code": "BSB"
+  },
+  {
+    "station_name": "VARKALA",
+    "station_code": "VAK"
+  },
+  {
+    "station_name": "VASAI ROAD",
+    "station_code": "BSR"
+  },
+  {
+    "station_name": "VASCO-DA-GAMA",
+    "station_code": "VSG"
+  },
+  {
+    "station_name": "Velankanni",
+    "station_code": "VLKN"
+  },
+  {
+    "station_name": "VERAVAL",
+    "station_code": "VRL"
+  },
+  {
+    "station_name": "VIDISHA",
+    "station_code": "BHS"
+  },
+  {
+    "station_name": "VIJAYAWADA",
+    "station_code": "BZA"
+  },
+  {
+    "station_name": "VILLUPURAM Jn.",
+    "station_code": "VM"
+  },
+  {
+    "station_name": "VIRAMGAM",
+    "station_code": "VG"
+  },
+  {
+    "station_name": "VIRUDUNAGAR",
+    "station_code": "JN"
+  },
+  {
+    "station_name": "VISAKHAPATNAM",
+    "station_code": "VSKP"
+  },
+  {
+    "station_name": "VIZIANAGARAM",
+    "station_code": "VZM"
+  },
+  {
+    "station_name": "VRIDDHACHALAM Jn.",
+    "station_code": "VRI"
+  },
+  {
+    "station_name": "WADI",
+    "station_code": "WADI"
+  },
+  {
+    "station_name": "WANKANER",
+    "station_code": "WKR"
+  },
+  {
+    "station_name": "WARANGAL",
+    "station_code": "WL"
+  },
+  {
+    "station_name": "WARDHA Jn.",
+    "station_code": "WR"
+  },
+  {
+    "station_name": "YESVANTPUR",
+    "station_code": "YPR"
+  },
+  {
+    "station_name": "ZAFARABAD",
+    "station_code": "ZBD"
+  }
+]

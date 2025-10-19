@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Filtered Live Train Tracker</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <style>
+    body { font-family: Arial; background: #f4f4f4; margin: 20px; }
+    #controls { margin-bottom: 15px; }
+    input, button { padding: 8px; margin-right: 10px; border-radius: 5px; border: 1px solid #ccc; }
+    button { background-color: #28a745; color: #fff; cursor: pointer; border: none; }
+    button:hover { background-color: #218838; }
+    #map { height: 500px; width: 100%; border-radius: 5px; border: 1px solid #ccc; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h2>Live Train Tracker (Filtered by Stations)</h2>
+  <div id="controls">
+    Source: <input type="text" id="source" placeholder="Station Code or Name">
+    Destination: <input type="text" id="destination" placeholder="Station Code or Name">
+    Date: <input type="date" id="journeyDate">
+    <button id="btnTrack">Track Trains</button>
+  </div>
+
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script>
+    let map = L.map('map').setView([20.5937, 78.9629], 5);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(map);
+    let routeLayer = L.layerGroup().addTo(map);
+    let intervalId = null;
+
+    document.getElementById('btnTrack').addEventListener('click', () => {
+      const source = document.getElementById('source').value.trim();
+      const dest = document.getElementById('destination').value.trim();
+      const date = document.getElementById('journeyDate').value;
+
+      if (!source || !dest || !date) { alert("Enter source, destination & date"); return; }
+
+      if (intervalId) clearInterval(intervalId);
+      fetchAndUpdate(source, dest, date);
+      intervalId = setInterval(() => fetchAndUpdate(source, dest, date), 30000);
+    });
+
+    function fetchAndUpdate(source, dest, date) {
+      // Fix: Use correct backend file name and path
+      fetch(`../backend/live Running.php?source=${encodeURIComponent(source)}&destination=${encodeURIComponent(dest)}&date=${encodeURIComponent(date)}`)
+        .then(res => res.json())
+        .then(data => updateMap(data))
+        .catch(err => {
+          routeLayer.clearLayers();
+          alert("Error fetching train data.");
+          console.error(err);
+        });
+    }
+
+    function updateMap(data) {
+      routeLayer.clearLayers();
+      if (!data.trains || data.trains.length === 0) {
+        alert("No trains found between these stations.");
+        return;
+      }
+
+      data.trains.forEach(train => {
+        const latlngs = [];
+        train.route.forEach(st => {
+          if (st.lat && st.lng) {
+            L.circleMarker([parseFloat(st.lat), parseFloat(st.lng)], {radius:6,color:'blue'})
+              .bindPopup(`<b>${st.station_name}</b><br>Sch Arr: ${st.scheduled_arrival}<br>Sch Dep: ${st.scheduled_departure}`)
+              .addTo(routeLayer);
+            latlngs.push([parseFloat(st.lat), parseFloat(st.lng)]);
+          }
+        });
+
+        if (latlngs.length>0) map.fitBounds(latlngs);
+
+        if (train.current_lat && train.current_lng) {
+          L.marker([parseFloat(train.current_lat), parseFloat(train.current_lng)], {icon: L.icon({
+            iconUrl: 'https://cdn-icons-png.flaticon.com/512/61/61231.png',
+            iconSize: [32,32]
+          })}).addTo(routeLayer)
+            .bindPopup(`<b>${train.train_name} (${train.train_number})</b><br>Current: ${train.current_status}`);
+        }
+      });
+    }
+  </script>
+</body>
+</html>

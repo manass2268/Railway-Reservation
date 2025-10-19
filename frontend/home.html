@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>IRCTC Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: #f7f9fb;
+            font-family: 'Poppins', Arial, sans-serif;
+            margin: 0;
+        }
+        .login-container {
+            max-width: 400px;
+            margin: 40px auto;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.10);
+            padding: 32px 24px 24px 24px;
+        }
+        .login-title {
+            text-align: center;
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #1b2a4e;
+            margin-bottom: 12px;
+            border-bottom: 3px solid #1b2a4e;
+            letter-spacing: 1px;
+        }
+        .login-form label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: #1b2a4e;
+        }
+        .login-form input[type="text"],
+        .login-form input[type="password"] {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #bfc9d9;
+            border-radius: 4px;
+            margin-bottom: 18px;
+            font-size: 1rem;
+        }
+        .forgot-link {
+            color: #1b2a4e;
+            font-size: 0.98rem;
+            text-decoration: underline;
+            margin-bottom: 18px;
+            display: block;
+            font-weight: 500;
+        }
+        .campaign-img {
+            width: 100%;
+            border-radius: 4px;
+            margin-bottom: 18px;
+            border: 1px solid #e0e6ef;
+        }
+        .captcha-box {
+            background: #1b2a4e;
+            color: #fff;
+            font-size: 2rem;
+            font-family: 'Poppins', Arial, sans-serif;
+            text-align: left;
+            padding: 10px 16px;
+            border-radius: 4px 4px 0 0;
+            letter-spacing: 2px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .refresh-captcha {
+            background: none;
+            border: none;
+            color: #fff;
+            font-size: 1.3rem;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+        .captcha-input {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #bfc9d9;
+            border-radius: 0 0 4px 4px;
+            margin-bottom: 18px;
+            font-size: 1rem;
+            border-top: none;
+        }
+        .otp-checkbox {
+            margin-bottom: 18px;
+            display: flex;
+            align-items: center;
+        }
+        .otp-checkbox input[type="checkbox"] {
+            margin-right: 8px;
+        }
+        .otp-checkbox label {
+            color: #1b2a4e;
+            font-weight: 600;
+            font-size: 1rem;
+        }
+        .sign-in-btn {
+            width: 100%;
+            background: #ff6a1a;
+            color: #fff;
+            font-size: 1.2rem;
+            font-weight: 700;
+            border: none;
+            border-radius: 4px;
+            padding: 12px 0;
+            margin-bottom: 14px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .sign-in-btn:hover {
+            background: #e25a0e;
+        }
+        .btn-row {
+            display: flex;
+            gap: 10px;
+        }
+        .btn-row button {
+            flex: 1;
+            background: #1b2a4e;
+            color: #fff;
+            font-size: 1rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 4px;
+            padding: 10px 0;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .btn-row button:hover {
+            background: #16306b;
+        }
+        .info-section {
+            margin: 24px 0;
+            text-align: center;
+        }
+        .ip-section {
+            background: #4e2d18;
+            color: #fff;
+            border-radius: 8px;
+            padding: 16px 18px;
+            margin: 18px auto;
+            max-width: 420px;
+        }
+        .ip-section span {
+            color: #ffb300;
+            font-weight: bold;
+        }
+        @media (max-width: 500px) {
+            .login-container { padding: 18px 4vw 18px 4vw; }
+            .login-title { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body style="background: url('../backend/IRCTC_Train_Image_V2-DKZ8ezEW.webp') center/cover no-repeat, #f7f9fb; min-height: 100vh; margin:0;">
+    <div style="min-height: 100vh; display: flex; align-items: center; justify-content: center;">
+        <div class="login-container" style="max-width: 540px; width: 100%; padding: 48px 36px 36px 36px;">
+            <div class="login-title">LOGIN</div>
+            <form class="login-form" id="loginForm" autocomplete="off">
+                <label for="username">User Name</label>
+                <input type="text" id="username" name="username" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+
+                <a href="forgetAccountDetails.html" class="forgot-link">FORGOT ACCOUNT DETAILS?</a>
+
+                <div class="captcha-box">
+                    <span id="captchaText">H=@@Wf</span>
+                    <button type="button" class="refresh-captcha" id="refreshCaptcha" title="Refresh Captcha">&#x21bb;</button>
+                </div>
+                <input type="text" id="captchaInput" class="captcha-input" placeholder="Enter Captcha" required>
+
+                <div class="otp-checkbox">
+                    <input type="checkbox" id="otpLogin">
+                    <label for="otpLogin">Login &amp; Booking With OTP</label>
+                </div>
+
+                <button type="submit" class="sign-in-btn">SIGN IN</button>
+                <div class="btn-row">
+                    <button type="button" onclick="window.location.href='register.html'">REGISTER</button>
+                    <button type="button" onclick="window.location.href='agentLogin.html'">AGENT LOGIN</button>
+                </div>
+            </form>
+            <div id="errorMsg" style="color:#e21d25;font-weight:600;text-align:center;margin-top:10px;"></div>
+            <!-- Live Time & IP Address Section -->
+            <div class="info-section">
+                <div id="liveTime" style="font-size: 1.1rem; color: #1b2a4e; font-weight: 600; margin-top: 6px;"></div>
+            </div>
+            <div class="ip-section">
+                <span>Caution:</span>
+                Your IP address <span id="ipAddress">Detecting...</span> is being monitored for security purpose.
+            </div>
+            <footer class="bg-gray-800 text-white py-8">
+                <div class="container mx-auto px-4 text-center">
+                    <img src="https://www.irctc.co.in/nget/assets/images/secondry-logo.png" alt="Indian Railways official logo" class="h-10 mx-auto">
+                    <p class="text-gray-400 text-sm mt-2">© 2025 Indian Railway Catering and Tourism Corporation Ltd.</p>
+                    <p class="text-gray-400 text-sm">Developed by Manas Singh</p>
+                    <p class="text-gray-400 text-sm">Contact: <a href="mailto:manassingh1509@gmail.com" class="text-red-600 hover:text-red-800">manassingh1509@gmail.com</a></p>
+                </div>
+            </footer>
+        </div>
+    </div>
+    <!-- Footer -->
+    <script>
+        // Simple captcha generator
+        function generateCaptcha() {
+            const chars = "ABCDEFGHJKLMNPQRSTUVWXYZabcdefghjkmnpqrstuvwxyz23456789";
+            let captcha = "";
+            for (let i = 0; i < 6; i++) {
+                captcha += chars.charAt(Math.floor(Math.random() * chars.length));
+            }
+            return captcha;
+        }
+        function setCaptcha() {
+            document.getElementById('captchaText').textContent = generateCaptcha();
+        }
+        document.getElementById('refreshCaptcha').onclick = setCaptcha;
+        setCaptcha();
+
+        document.getElementById('loginForm').onsubmit = function(e) {
+            e.preventDefault();
+            const username = document.getElementById('username').value.trim();
+            const password = document.getElementById('password').value;
+            const captchaInput = document.getElementById('captchaInput').value.trim();
+            const captchaText = document.getElementById('captchaText').textContent.trim();
+            const errorMsg = document.getElementById('errorMsg');
+
+            errorMsg.textContent = "";
+
+            if (!username || !password) {
+                errorMsg.textContent = "Please enter both username and password.";
+                return;
+            }
+            if (captchaInput !== captchaText) {
+                errorMsg.textContent = "Captcha does not match!";
+                setCaptcha();
+                return;
+            }
+
+            fetch('http://localhost:5000/login', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ username, password })
+            })
+            .then(res => res.json())
+            .then(data => {
+                if (data.success) {
+                    window.location.href = 'dashboard.html';
+                } else {
+                    errorMsg.textContent = data.message || "Invalid credentials.";
+                    setCaptcha();
+                }
+            })
+            .catch(() => {
+                errorMsg.textContent = "Server error. Please try again.";
+            });
+        };
+
+        // Live Time
+        function updateTime() {
+            const now = new Date();
+            const dateStr = now.toLocaleDateString('en-GB', {
+                day: '2-digit', month: 'short', year: 'numeric'
+            });
+            const timeStr = now.toLocaleTimeString('en-GB', { hour12: false });
+            document.getElementById('liveTime').textContent = `${dateStr} [${timeStr}]`;
+        }
+        setInterval(updateTime, 1000);
+        updateTime();
+
+        // Get IP Address (using public API)
+        fetch('https://api.ipify.org?format=json')
+            .then(res => res.json())
+            .then(data => {
+                document.getElementById('ipAddress').textContent = data.ip;
+            })
+            .catch(() => {
+                document.getElementById('ipAddress').textContent = 'Unavailable';
+            });
+    </script>
+</body>
+</html>

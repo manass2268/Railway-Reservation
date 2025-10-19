@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to IRCTC - Indian Railways</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="bg-gradient-to-br from-blue-200 to-blue-500 min-h-screen flex flex-col">
+    <header class="bg-white shadow-md">
+        <div class="flex items-center justify-between px-6 py-4">
+            <img src="https://www.irctc.co.in/nget/assets/images/logo.png" alt="Indian Railways Logo" class="h-16">
+            <h1 class="text-2xl font-bold text-[#1b2a4e]">IRCTC - Indian Railways</h1>
+            <button id="menuBtn" class="p-2 border border-gray-200 rounded hover:bg-gray-100 focus:outline-none">
+                <svg class="h-7 w-7 text-gray-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <rect x="4" y="7" width="16" height="2" rx="1" fill="currentColor"/>
+                    <rect x="4" y="11" width="16" height="2" rx="1" fill="currentColor"/>
+                    <rect x="4" y="15" width="16" height="2" rx="1" fill="currentColor"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main class="flex-grow flex items-center justify-center">
+        <div class="text-center text-white p-10 bg-[#1b2a4e] rounded-lg shadow-lg">
+            <h2 class="text-3xl font-bold mb-4">Welcome to IRCTC</h2>
+            <p class="mb-6">Your one-stop solution for booking train tickets, checking train schedules, and much more!</p>
+            <a href="get_start.html" class="bg-orange-500 text-white font-bold py-2 px-4 rounded hover:bg-orange-600 transition duration-300">Get Started</a>
+        </div>
+    </main>
+
+    <footer class="bg-white text-center py-4">
+        <p class="text-gray-600">© 2023 Indian Railways. All rights reserved.</p>
+    </footer>
+
+    <!-- Side Navigation Drawer -->
+    <div id="sideNav" class="fixed top-0 right-0 h-full w-80 bg-white shadow-2xl z-50 transform translate-x-full transition-transform duration-300 ease-in-out">
+        <div class="flex flex-col h-full">
+            <div class="flex justify-end p-4">
+                <button id="closeNav" class="text-gray-500 hover:text-red-600 text-3xl font-bold focus:outline-none">&times;</button>
+            </div>
+            <!-- LOGIN button -->
+            <a href="home.html" class="block w-full bg-[#1b2a4e] text-white font-bold py-2 rounded mb-2 text-center">LOGIN</a>
+            <!-- Real-time date/time -->
+            <div class="text-center text-sm font-mono mb-2 text-[#1b2a4e]">
+                <span id="dateTime"></span>
+            </div>
+            <!-- IRCTC EXCLUSIVE button -->
+            <button class="w-full bg-[#1b2a4e] text-white font-bold py-2 rounded mb-4">IRCTC EXCLUSIVE</button>
+            <!-- Navigation Links -->
+            <nav class="flex-1 overflow-y-auto">
+                <ul class="space-y-1 text-[#1b2a4e] font-semibold text-base px-6">
+                    <li><a href="#" class="flex items-center py-2 border-b border-gray-200">TRAINS</a></li>
+                    <li><a href="#" class="flex items-center py-2 border-b border-gray-200">LOYALTY</a></li>
+                    <li><a href="#" class="flex items-center py-2 border-b border-gray-200">IRCTC eWallet</a></li>
+                    <li><a href="#" class="flex items-center py-2 border-b border-gray-200">BUSES</a></li>
+                    <li><a href="#" class="flex items-center py-2 border-b border-gray-200">FLIGHTS</a></li>
+                    <li><a href="#" class="flex items-center py-2 border-b border-gray-200">HOTELS</a></li>
+                    <li><a href="memberLogin.html" class="flex items-center py-2 border-b border-gray-200">Agent Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+    <div id="navOverlay" class="fixed inset-0 bg-black bg-opacity-30 z-40 hidden"></div>
+
+    <script>
+        // Side nav open/close logic
+        const menuBtn = document.getElementById('menuBtn');
+        const sideNav = document.getElementById('sideNav');
+        const closeNav = document.getElementById('closeNav');
+        const navOverlay = document.getElementById('navOverlay');
+
+        menuBtn.addEventListener('click', () => {
+            sideNav.classList.remove('translate-x-full');
+            navOverlay.classList.remove('hidden');
+        });
+        closeNav.addEventListener('click', () => {
+            sideNav.classList.add('translate-x-full');
+            navOverlay.classList.add('hidden');
+        });
+        navOverlay.addEventListener('click', () => {
+            sideNav.classList.add('translate-x-full');
+            navOverlay.classList.add('hidden');
+        });
+
+        // Date/Time display
+        function updateDateTime() {
+            const now = new Date();
+            const dateStr = now.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
+            const timeStr = now.toLocaleTimeString('en-GB', { hour12: false });
+            document.getElementById('dateTime').textContent = `${dateStr} [${timeStr}]`;
+        }
+        updateDateTime();
+        setInterval(updateDateTime, 1000);
+    </script>
+</body>
+</body>
+</html>

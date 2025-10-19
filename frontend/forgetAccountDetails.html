@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FORGOT ACCOUNT DETAILS - IRCTC</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: #f7f9fb;
+            font-family: 'Poppins', Arial, sans-serif;
+            margin: 0;
+        }
+        .logo-bar {
+            position: relative;
+            width: 100%;
+            height: 70px;
+            margin-bottom: 18px;
+        }
+        .irctc-logo-topright {
+            position: absolute;
+            top: 12px;
+            right: 32px;
+            z-index: 10;
+            height: 48px;
+        }
+        .indian-railways-logo {
+            position: absolute;
+            top: 12px;
+            left: 32px;
+            z-index: 10;
+            height: 48px;
+        }
+        .main-container {
+            max-width: 700px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.10);
+            padding: 32px 24px 24px 24px;
+        }
+        .page-title {
+            text-align: center;
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #1b2a4e;
+            margin-bottom: 28px;
+            letter-spacing: 1px;
+        }
+        .form-row {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        label {
+            font-weight: 600;
+            color: #222;
+            margin-bottom: 6px;
+        }
+        input[type="text"], input[type="email"] {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #bfc9d9;
+            border-radius: 4px;
+            font-size: 1rem;
+            margin-bottom: 4px;
+        }
+        .captcha-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        .captcha-img {
+            background: #1b2a4e;
+            color: #fff;
+            border-radius: 4px;
+            padding: 12px 32px;
+            font-size: 2rem;
+            font-family: 'Poppins', Arial, sans-serif;
+            letter-spacing: 2px;
+            font-weight: 600;
+            min-width: 160px;
+            text-align: center;
+        }
+        .refresh-captcha {
+            background: none;
+            border: none;
+            color: #fff;
+            font-size: 1.6rem;
+            cursor: pointer;
+            margin-left: 10px;
+            background: #1b2a4e;
+            border-radius: 50%;
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .btn-row {
+            display: flex;
+            gap: 32px;
+            margin-top: 24px;
+            justify-content: center;
+        }
+        .btn {
+            flex: 1;
+            background: #ff6a1a;
+            color: #fff;
+            font-size: 1.1rem;
+            font-weight: 700;
+            border: none;
+            border-radius: 6px;
+            padding: 14px 0;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .btn:hover {
+            background: #e25a0e;
+        }
+        .note {
+            background: #eaf6ff;
+            color: #1b2a4e;
+            font-size: 1rem;
+            border-radius: 6px;
+            padding: 12px 16px;
+            margin-top: 18px;
+            text-align: left;
+        }
+        .msg {
+            text-align: center;
+            font-size: 1rem;
+            color: #e21d25;
+            margin-top: 10px;
+            font-weight: 600;
+        }
+        .ip-section {
+            background: #4e2d18;
+            color: #fff;
+            border-radius: 8px;
+            padding: 16px 18px;
+            margin: 18px auto;
+            max-width: 420px;
+        }
+        .ip-section span {
+            color: #ffb300;
+            font-weight: bold;
+        }
+        .info-section {
+            margin: 24px 0;
+            text-align: center;
+        }
+        @media (max-width: 700px) {
+            .main-container { padding: 18px 4vw 18px 4vw; }
+            .page-title { font-size: 1.3rem; }
+            .logo-bar { height: 50px; }
+            .irctc-logo-topright, .indian-railways-logo { height: 36px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="logo-bar">
+        <img src="https://www.irctc.co.in/nget/assets/images/secondry-logo.png" alt="Indian Railways logo" class="indian-railways-logo">
+        <img src="https://www.irctc.co.in/nget/assets/images/logo.png" alt="IRCTC logo" class="irctc-logo-topright">
+    </div>
+    <div class="main-container">
+        <div class="page-title">FORGOT ACCOUNT DETAILS</div>
+        <form id="forgotForm" autocomplete="off">
+            <div class="form-row">
+                <div>
+                    <label for="inputValue">IRCTC Phone Number / Email Id <span style="color:#e21d25">*</span> :</label>
+                    <input type="text" id="inputValue" name="inputValue" required placeholder="Enter Phone Number / Email Id">
+                </div>
+                <div>
+                    <label for="captchaInput">Captcha <span style="color:#e21d25">*</span> :</label>
+                    <input type="text" id="captchaInput" name="captchaInput" required placeholder="Captcha">
+                </div>
+                <div class="captcha-row">
+                    <div class="captcha-img" id="captchaText">md37m</div>
+                    <button type="button" class="refresh-captcha" id="refreshCaptcha" title="Refresh Captcha">&#x21bb;</button>
+                </div>
+            </div>
+            <div class="btn-row">
+                <button type="button" class="btn" onclick="window.location.href='home.html'">Back</button>
+                <button type="submit" class="btn" onclick="window.location.href='updateAccountDetails.html'">Next</button>
+            </div>
+            <div class="note">
+                <b>Note:</b> Please ensure to keep your Email id and Mobile number updated in profile section.
+            </div>
+            <div class="info-section">
+                <div id="liveTime" style="font-size: 1.1rem; color: #1b2a4e; font-weight: 600; margin-top: 6px;"></div>
+            </div>
+            <div class="ip-section">
+                <span>Caution:</span>
+                Your IP address <span id="ipAddress">Detecting...</span> is being monitored for security purpose.
+            </div>
+            <div id="msg" class="msg"></div>
+        </form>
+    </div>
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <img src="https://www.irctc.co.in/nget/assets/images/secondry-logo.png" alt="Indian Railways official logo" class="h-10 mx-auto">
+            <p class="text-gray-400 text-sm mt-2">© 2025 Indian Railway Catering and Tourism Corporation Ltd.</p>
+            <p class="text-gray-400 text-sm">Developed by Manas Singh</p>
+            <p class="text-gray-400 text-sm">Contact: <a href="mailto:manassingh1509@gmail.com" class="text-red-600 hover:text-red-800">manassingh1509@gmail.com</a></p>
+        </div>
+    </footer>
+    <script>
+        // Simple captcha generator
+        function generateCaptcha() {
+            const chars = "ABCDEFGHJKLMNPQRSTUVWXYZabcdefghjkmnpqrstuvwxyz23456789";
+            let captcha = "";
+            for (let i = 0; i < 5; i++) {
+                captcha += chars.charAt(Math.floor(Math.random() * chars.length));
+            }
+            return captcha;
+        }
+        function setCaptcha() {
+            document.getElementById('captchaText').textContent = generateCaptcha();
+        }
+        document.getElementById('refreshCaptcha').onclick = setCaptcha;
+        setCaptcha();
+
+        document.getElementById('forgotForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const value = document.getElementById('inputValue').value.trim();
+            const captchaInput = document.getElementById('captchaInput').value.trim();
+            const captchaText = document.getElementById('captchaText').textContent.trim();
+            const msgDiv = document.getElementById('msg');
+
+            if (!value) {
+                msgDiv.textContent = "Please enter your IRCTC Phone Number or Email Id.";
+                return;
+            }
+            if (!captchaInput) {
+                msgDiv.textContent = "Please enter captcha.";
+                return;
+            }
+            if (captchaInput !== captchaText) {
+                msgDiv.textContent = "Captcha does not match!";
+                setCaptcha();
+                return;
+            }
+
+            fetch('http://localhost:5000/forgot-password', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({ value })
+            })
+            .then(res => res.json())
+            .then(data => {
+                if (data.reset_link) {
+                    // Only allow Next if backend confirms match
+                    window.location.href = data.reset_link;
+                } else {
+                    msgDiv.textContent = data.message || "Not registered.";
+                    setCaptcha();
+                }
+            })
+            .catch(() => {
+                msgDiv.textContent = "Server error. Please try again.";
+            });
+        });
+        // Live Time
+        function updateTime() {
+            const now = new Date();
+            const dateStr = now.toLocaleDateString('en-GB', {
+                day: '2-digit', month: 'short', year: 'numeric'
+            });
+            const timeStr = now.toLocaleTimeString('en-GB', { hour12: false });
+            document.getElementById('liveTime').textContent = `${dateStr} [${timeStr}]`;
+        }
+        setInterval(updateTime, 1000);
+        updateTime();
+
+        // Get IP Address (using public API)
+        fetch('https://api.ipify.org?format=json')
+            .then(res => res.json())
+            .then(data => {
+                document.getElementById('ipAddress').textContent = data.ip;
+            })
+            .catch(() => {
+                document.getElementById('ipAddress').textContent = 'Unavailable';
+            });
+    </script>
+</body>
+</html>

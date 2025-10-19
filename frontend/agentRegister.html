@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>IRCTC Agent Registration</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: #f7f9fb;
+            font-family: 'Poppins', Arial, sans-serif;
+            margin: 0;
+        }
+        .main-row {
+            display: flex;
+            gap: 32px;
+            max-width: 1400px;
+            margin: 32px auto;
+        }
+        .form-col {
+            flex: 2;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.10);
+            padding: 32px 28px 24px 28px;
+        }
+        .faq-col {
+            flex: 1;
+            background: #f7f9fb;
+            border-radius: 10px;
+            padding: 24px 18px;
+            min-width: 340px;
+        }
+        .title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #1b2a4e;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            color: #e21d25;
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+        .info-list {
+            font-size: 0.98rem;
+            margin-bottom: 18px;
+            color: #1b2a4e;
+        }
+        .info-list li {
+            margin-bottom: 4px;
+        }
+        form label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 6px;
+            color: #1b2a4e;
+        }
+        form input, form select {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #bfc9d9;
+            border-radius: 4px;
+            margin-bottom: 18px;
+            font-size: 1rem;
+            background: #f7f9fb;
+        }
+        .form-row {
+            display: flex;
+            gap: 16px;
+        }
+        .form-row > div {
+            flex: 1;
+        }
+        .captcha-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 18px;
+        }
+        .captcha-img {
+            background: #eaeaea;
+            border-radius: 4px;
+            padding: 8px 16px;
+            font-size: 1.2rem;
+            font-family: 'Poppins', Arial, sans-serif;
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+        .btn-row {
+            display: flex;
+            gap: 12px;
+            margin-top: 10px;
+        }
+        .btn-row button {
+            flex: 1;
+            background: #1b2a4e;
+            color: #fff;
+            font-size: 1rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 4px;
+            padding: 12px 0;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .btn-row button:hover {
+            background: #e21d25;
+        }
+        .note {
+            font-size: 0.98rem;
+            color: #e21d25;
+            margin-bottom: 12px;
+            text-align: left;
+        }
+        .success {
+            color: #1b2a4e;
+            font-weight: 600;
+            text-align: left;
+            margin-top: 10px;
+        }
+        .faq-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #1b2a4e;
+            margin-bottom: 12px;
+        }
+        .faq-list {
+            background: #e7d7bc;
+            border-radius: 6px;
+            padding: 12px;
+            font-size: 1rem;
+        }
+        .faq-list details {
+            margin-bottom: 8px;
+        }
+        .faq-list summary {
+            font-weight: 600;
+            cursor: pointer;
+        }
+        @media (max-width: 900px) {
+            .main-row { flex-direction: column; gap: 0; }
+            .faq-col { min-width: 0; margin-top: 24px; }
+        }
+        @media (max-width: 600px) {
+            .form-col { padding: 18px 4vw 18px 4vw; }
+            .title { font-size: 1.1rem; }
+            .form-row { flex-direction: column; gap: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-red-600 py-4 px-6 flex items-center">
+        <div class="flex items-center justify-between px-6 py-2">
+            <img src="https://www.irctc.co.in/nget/assets/images/secondry-logo.png" alt="IRCTC Logo" class="h-12">
+        <div class="flex items-center space-x-4">
+    </div>
+    <div class="main-row">
+        <div class="form-col">
+            <div class="title">Create Your IRCTC Agent Account</div>
+            <div class="subtitle">Agent Registration</div>
+            <ul class="info-list">
+                <li>1. Creating a valid account is mandatory for IRCTC agent registration.</li>
+                <li>2. Opening Advance Reservation Period (ARP) ticket and Opening Ticket is not allowed for unauthorized users.</li>
+                <li>3. Use a valid mobile number and email ID for registration.</li>
+            </ul>
+            <form id="agentRegisterForm" autocomplete="off">
+                <label for="userName">User Name</label>
+                <input type="text" id="userName" name="userName" required>
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" name="fullName" required>
+                <label for="password">Password</label>
+                <div style="position:relative;">
+                    <input type="password" id="password" name="password" required style="padding-right:10px;">
+                    <button type="button" id="togglePwd" style="position:absolute;top:8px;right:8px;background:none;border:none;cursor:pointer;font-size:1.1rem;">👁️</button>
+                </div>
+                <label for="confirmPassword">Confirm Password</label>
+                <div style="position:relative;">
+                    <input type="password" id="confirmPassword" name="confirmPassword" required style="padding-right:10px;">
+                    <button type="button" id="toggleConfirmPwd" style="position:absolute;top:8px;right:8px;background:none;border:none;cursor:pointer;font-size:1.1rem;">👁️</button>
+                </div>
+                <label for="email">Email ID</label>
+                <input type="email" id="email" name="email" required>
+                <label for="mobile">Mobile Number</label>
+                <input type="text" id="mobile" name="mobile" maxlength="10" pattern="\d{10}" required>
+                <label for="state">State</label>
+                <select id="state" name="state" required>
+                    <option value="">Select State</option>
+                    <option value="Andhra Pradesh">Andhra Pradesh</option>
+                    <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                    <option value="Assam">Assam</option>
+                    <option value="Bihar">Bihar</option>
+                    <option value="Chhattisgarh">Chhattisgarh</option>
+                    <option value="Goa">Goa</option>
+                    <option value="Gujarat">Gujarat</option>
+                    <option value="Haryana">Haryana</option>
+                    <option value="Himachal Pradesh">Himachal Pradesh</option>
+                    <option value="Jharkhand">Jharkhand</option>
+                    <option value="Karnataka">Karnataka</option>
+                    <option value="Kerala">Kerala</option>
+                    <option value="Madhya Pradesh">Madhya Pradesh</option>
+                    <option value="Maharashtra">Maharashtra</option>
+                    <option value="Manipur">Manipur</option>
+                    <option value="Meghalaya">Meghalaya</option>
+                    <option value="Mizoram">Mizoram</option>
+                    <option value="Nagaland">Nagaland</option>
+                    <option value="Odisha">Odisha</option>
+                    <option value="Punjab">Punjab</option>
+                    <option value="Rajasthan">Rajasthan</option>
+                    <option value="Sikkim">Sikkim</option>
+                    <option value="Tamil Nadu">Tamil Nadu</option>
+                    <option value="Telangana">Telangana</option>
+                    <option value="Tripura">Tripura</option>
+                    <option value="Uttar Pradesh">Uttar Pradesh</option>
+                    <option value="Uttarakhand">Uttarakhand</option>
+                    <option value="West Bengal">West Bengal</option>
+                    <option value="Andaman and Nicobar Islands">Andaman and Nicobar Islands</option>
+                    <option value="Chandigarh">Chandigarh</option>
+                    <option value="Dadra and Nagar Haveli and Daman and Diu">Dadra and Nagar Haveli and Daman and Diu</option>
+                    <option value="Delhi">Delhi</option>
+                    <option value="Jammu and Kashmir">Jammu and Kashmir</option>
+                    <option value="Ladakh">Ladakh</option>
+                    <option value="Lakshadweep">Lakshadweep</option>
+                    <option value="Puducherry">Puducherry</option>
+                </select>
+                <label for="city">City</label>
+                <input type="text" id="city" name="city" required>
+                <label for="pincode">Pin Code</label>
+                <input type="text" id="pincode" name="pincode" maxlength="6" pattern="\d{6}" required>
+                <div class="captcha-row">
+                    <div class="captcha-img" id="captchaText">rYPa</div>
+                    <input type="text" id="captchaInput" placeholder="Enter Captcha" required style="flex:1;">
+                    <button type="button" id="refreshCaptcha" style="background:#e21d25;color:#fff;border:none;border-radius:4px;padding:8px 16px;cursor:pointer;">Refresh</button>
+                </div>
+                <div class="btn-row">
+                    <button type="submit">Submit</button>
+                    <button type="reset">Clear</button>
+                </div>
+                <div class="note">Password must be at least 8 characters and contain a number & special character.</div>
+            </form>
+            <div id="msg" class="success"></div>
+        </div>
+        <div class="faq-col">
+            <div class="faq-title">Help & FAQ</div>
+            <div class="faq-list">
+                <details>
+                    <summary>What is the IRCTC Ticketing Website?</summary>
+                    <div>IRCTC is the official portal for railway ticket booking in India.</div>
+                </details>
+                <details>
+                    <summary>Why do I need to register in IRCTC?</summary>
+                    <div>Registration is required for booking tickets and accessing agent services.</div>
+                </details>
+                <details>
+                    <summary>How can I register as IRCTC agent?</summary>
+                    <div>Fill the registration form and submit valid details. Your account will be verified by IRCTC.</div>
+                </details>
+                <details>
+                    <summary>Can I register multiple agents with same mobile number?</summary>
+                    <div>No, each agent must use a unique mobile number and email ID.</div>
+                </details>
+                <details>
+                    <summary>Where should I enter my IRCTC agent password?</summary>
+                    <div>Enter your password in the password field above.</div>
+                </details>
+                <details>
+                    <summary>Can I update my personal details after registration?</summary>
+                    <div>Yes, you can update your profile after registration.</div>
+                </details>
+            </div>
+        </div>
+        <!-- Footer -->
+    </div>
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <img src="https://www.irctc.co.in/nget/assets/images/secondry-logo.png" alt="Indian Railways official logo" class="h-10 mx-auto">
+            <p class="text-gray-400 text-sm mt-2">© 2025 Indian Railway Catering and Tourism Corporation Ltd.</p>
+            <p class="text-gray-400 text-sm">Developed by Manas Singh</p>
+            <p class="text-gray-400 text-sm">Contact: <a href="mailto:manassingh1509@gmail.com" class="text-red-600 hover:text-red-800">manassingh1509@gmail.com</a></p>
+        </div>
+    </footer>
+    <script>
+        document.getElementById('togglePwd').onclick = function() {
+        const pwd = document.getElementById('password');
+        pwd.type = pwd.type === 'password' ? 'text' : 'password';
+        this.textContent = pwd.type === 'password' ? '👁️' : '🙈';
+        };
+        document.getElementById('toggleConfirmPwd').onclick = function() {
+        const cpwd = document.getElementById('confirmPassword');
+        cpwd.type = cpwd.type === 'password' ? 'text' : 'password';
+        this.textContent = cpwd.type === 'password' ? '👁️' : '🙈';
+        };
+        // Simple captcha generator
+        function generateCaptcha() {
+            const chars = "ABCDEFGHJKLMNPQRSTUVWXYZabcdefghjkmnpqrstuvwxyz23456789";
+            let captcha = "";
+            for (let i = 0; i < 4; i++) {
+                captcha += chars.charAt(Math.floor(Math.random() * chars.length));
+            }
+            return captcha;
+        }
+        function setCaptcha() {
+            document.getElementById('captchaText').textContent = generateCaptcha();
+        }
+        document.getElementById('refreshCaptcha').onclick = setCaptcha;
+        setCaptcha();
+
+        document.getElementById('agentRegisterForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const pwd = document.getElementById('password').value;
+            const cpwd = document.getElementById('confirmPassword').value;
+            const captchaInput = document.getElementById('captchaInput').value.trim();
+            const captchaText = document.getElementById('captchaText').textContent.trim();
+            if (pwd !== cpwd) {
+                document.getElementById('msg').textContent = "Passwords do not match!";
+                return;
+            }
+            if (pwd.length < 8 || !/\d/.test(pwd) || !/[!@#$%^&*]/.test(pwd)) {
+                document.getElementById('msg').textContent = "Password must be at least 8 characters and contain a number & special character.";
+                return;
+            }
+            if (captchaInput !== captchaText) {
+                document.getElementById('msg').textContent = "Captcha does not match!";
+                return;
+            }
+            // Collect data
+            const data = {
+                userName: document.getElementById('userName').value,
+                fullName: document.getElementById('fullName').value,
+                password: pwd,
+                email: document.getElementById('email').value,
+                mobile: document.getElementById('mobile').value,
+                state: document.getElementById('state').value,
+                city: document.getElementById('city').value,
+                pincode: document.getElementById('pincode').value
+            };
+            fetch('http://localhost:5000/register/agent', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify(data)
+            })
+            .then(res => res.json())
+            .then(result => {
+                if(result.success){
+                    document.getElementById('msg').textContent = "Agent registered successfully!";
+                    document.getElementById('agentRegisterForm').reset();
+                    setCaptcha();
+                } else {
+                    document.getElementById('msg').textContent = "Registration failed!";
+                }
+            })
+            .catch(() => {
+                document.getElementById('msg').textContent = "Server error!";
+            });
+        });
+    </script>
+</body>
+</html>

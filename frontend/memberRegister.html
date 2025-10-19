@@ -1,0 +1,69 @@
+// frontend/memberRegister.html doesnt exist, so we will create a new file for agent registration and the line no. 38 will be replaced with the new file path.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agent Registration</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f5f6fa; }
+        .container { max-width: 400px; margin: 40px auto; background: #fff; padding: 32px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);}
+        h2 { color: #273c75; margin-bottom: 24px; text-align: center;}
+        label { display: block; margin-bottom: 6px; color: #353b48;}
+        input { width: 100%; padding: 8px; margin-bottom: 16px; border-radius: 5px; border: 1px solid #dcdde1;}
+        button { width: 100%; background: #e84118; color: #fff; padding: 10px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer;}
+        button:hover { background: #c23616;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Agent Registration</h2>
+        <form id="agentRegisterForm">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="phone">Phone</label>
+            <input type="text" id="phone" name="phone" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit">Register
+                <a href="http://"></a>
+            </button> 
+        </form>
+        <div id="msg" style="margin-top:16px;text-align:center;"></div>
+    </div>
+    <script>
+        document.getElementById('agentRegisterForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const data = {
+                name: document.getElementById('name').value,
+                phone: document.getElementById('phone').value,
+                email: document.getElementById('email').value,
+                username: document.getElementById('username').value,
+                password: document.getElementById('password').value
+            };
+            fetch('http://localhost:5000/register/agent', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify(data)
+            })
+            .then(res => res.json())
+            .then(data => {
+                document.getElementById('msg').innerText = data.success ? 'Agent registered successfully!' : 'Registration failed!';
+                if(data.success) document.getElementById('agentRegisterForm').reset();
+            })
+            .catch(() => {
+                document.getElementById('msg').innerText = 'Server error!';
+            });
+        });
+    </script>
+</body>
+</html>

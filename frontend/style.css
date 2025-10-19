@@ -1,0 +1,26 @@
+ @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+body {
+    background-image: url('IRCTC_Train_Image_V2-DKZ8ezEW.webp'); /* Update this link */
+    background-repeat: no-repeat;
+    background-size: cover; 
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8fafc;
+}
+.railway-pattern {
+    background-image: url(":image/svg+xmlIRCTC_Train_Image_V2-DKZ8ezEW.webp,..."); /* Keep your existing styles intact */
+}
+        
+        .btn-primary {
+            background-color: #E21D25;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            background-color: #C41C22;
+            transform: translateY(-2px);
+        }
+        
+        .input-field:focus {
+            border-color: #E21D25;
+            box-shadow: 0 0 0 1px #E21D25;
+        }

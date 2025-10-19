@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>IRCTC Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            min-height: 100vh;
+            background-image: url('IRCTC_Train_Image_V2-DKZ8ezEW.webp'), linear-gradient(135deg, #f8fafc 0%, #e21d25 100%);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .backdrop {
+            background: rgba(255,255,255,0.92);
+            min-height: 100vh;
+        }
+        .nav-link {
+            transition: color 0.2s;
+        }
+        .nav-link:hover {
+            color: #e21d25;
+        }
+        .form-label {
+            font-weight: 500;
+            color: #e21d25;
+        }
+        .form-input, .form-select {
+            border: 1px solid #e21d25;
+            border-radius: 8px;
+            padding: 10px;
+            width: 100%;
+            margin-bottom: 12px;
+            font-size: 1rem;
+        }
+        .form-btn {
+            background: #e21d25;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            padding: 12px 0;
+            width: 100%;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .form-btn:hover {
+            background: #c41c22;
+        }
+    </style>
+</head>
+<body>
+    <div class="backdrop">
+        
+        <!-- Top Navigation Bar -->
+        <nav class="bg-white shadow flex items-center justify-between px-6 py-3">
+            <div class="flex items-center">
+                <img src="https://www.irctc.co.in/nget/assets/images/secondry-logo.png" alt="Indian Railways Logo" class="h-10 mr-4">
+                <span class="text-xl font-bold text-red-600">IRCTC Dashboard</span>
+            </div>
+            <div class="flex space-x-6">
+                <a href="dashboard.html" class="nav-link text-gray-700 font-medium">Home</a>
+                <a href="booking.html" class="nav-link text-gray-700 font-medium">Book Ticket</a>
+                <a href="help.html" class="nav-link text-gray-700 font-medium">Help</a>
+                <a href="contact.html" class="nav-link text-gray-700 font-medium">Contact</a>
+            </div>
+            <div class="relative">
+                <button id="profileBtn" class="flex items-center focus:outline-none">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Profile" class="h-9 w-9 rounded-full border-2 border-red-600">
+                    <span class="ml-2 text-gray-700 font-medium">Profile</span>
+                </button>
+                <!-- Profile Card (hidden by default) -->
+                <div id="profileCard" class="absolute right-0 mt-2 w-64 bg-white rounded-lg shadow-lg border border-red-200 p-4 z-10 hidden">
+                    <div class="flex items-center mb-3">
+                        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Profile" class="h-12 w-12 rounded-full border-2 border-red-600 mr-3">
+                        <div>
+                            <div class="font-bold text-lg text-red-600" id="profileName">Manas Singh</div>
+                            <div class="text-sm text-gray-400" id="profileEmail" style="width: 50px; text-overflow: ellipsis;">manassingh1509@gmail.com</div>
+                        </div>
+                    </div>
+                    <div class="text-sm text-gray-700 mb-2" id="profilePhone">Phone: 6307331991</div>
+                    <a href="../irctc login/irctc_login.html" class="block w-full text-center bg-red-600 text-white py-2 rounded-md mt-2 hover:bg-red-700">Logout</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Booking Form Section -->
+        <main class="flex flex-col items-center justify-center py-10">
+            <div class="bg-white rounded-xl shadow-2xl border border-red-200 p-8 max-w-2xl w-full">
+                <h2 class="text-2xl font-bold text-red-600 mb-6 text-center">Book Your Train Ticket</h2>
+                <form id="trainSearchForm">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="form-label" for="origin">From</label>
+                            <input type="text" id="origin" name="origin" class="form-input" placeholder="Enter From Station" required>
+                        </div>
+                        <div>
+                            <label class="form-label" for="destination">To</label>
+                            <input type="text" id="destination" name="destination" class="form-input" placeholder="Enter To Station" required>
+                        </div>
+                        <div>
+                            <label class="form-label" for="jDate">Journey Date</label>
+                            <input type="date" id="jDate" name="jDate" class="form-input" required>
+                        </div>
+                        <div>
+                            <label class="form-label" for="journeyClass">Class</label>
+                            <select id="journeyClass" name="journeyClass" class="form-select">
+                                <option>All Classes</option>
+                                <option>1A - First AC</option>
+                                <option>2A - Second AC</option>
+                                <option>3A - Third AC</option>
+                                <option>SL - Sleeper</option>
+                                <option>CC - Chair Car</option>
+                                <option>2S - Second Sitting</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="form-label" for="journeyQuota">Quota</label>
+                            <select id="journeyQuota" name="journeyQuota" class="form-select">
+                                <option>GENERAL</option>
+                                <option>TATKAL</option>
+                                <option>LADIES</option>
+                                <option>DIVYAANG</option>
+                                <option>PWD</option>
+                            </select>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <input type="checkbox" id="flexDate" name="flexDate" class="form-checkbox">
+                            <label for="flexDate" class="text-gray-700">Flexible With Date</label>
+                            <input type="checkbox" id="availableBerth" name="availableBerth" class="form-checkbox">
+                            <label for="availableBerth" class="text-gray-700">Available Berth</label>
+                        </div>
+                    </div>
+                    <button type="submit" class="form-btn mt-6">Search Trains</button>
+                </form>
+                <!-- Train Results Section (add after form) -->
+                <div id="trainResults" class="mt-8 max-w-2xl w-full"></div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-gray-800 text-white py-8 mt-10">
+            <div class="container mx-auto px-4 text-center">
+                <img src="https://www.irctc.co.in/nget/assets/images/secondry-logo.png" alt="Indian Railways official logo" class="h-10 mx-auto">
+                <p class="text-gray-400 text-sm mt-2">© 2025 Indian Railway Catering and Tourism Corporation Ltd.</p>
+                <p class="text-gray-400 text-sm">Developed by Manas Singh</p>
+                <p class="text-gray-400 text-sm">Contact: <a href="mailto:manassingh@example.com" class="text-red-600 hover:text-red-800">manassingh1509@gmail.com</a></p>
+            </div>
+        </footer>
+    </div>
+    <script>
+    // Profile card toggle
+    const profileBtn = document.getElementById('profileBtn');
+    const profileCard = document.getElementById('profileCard');
+    profileBtn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        profileCard.classList.toggle('hidden');
+    });
+    document.addEventListener('click', function(e) {
+        if (!profileCard.classList.contains('hidden')) {
+            profileCard.classList.add('hidden');
+        }
+    });
+    profileCard.addEventListener('click', function(e) {
+        e.stopPropagation();
+    });
+
+    // Train search JS
+    const trainResults = document.getElementById('trainResults');
+    document.getElementById('trainSearchForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        // Collect form data
+        const origin = document.getElementById('origin').value.trim();
+        const destination = document.getElementById('destination').value.trim();
+        const jDate = document.getElementById('jDate').value;
+        const journeyClass = document.getElementById('journeyClass').value;
+        const journeyQuota = document.getElementById('journeyQuota').value;
+        const flexDate = document.getElementById('flexDate').checked;
+        const availableBerth = document.getElementById('availableBerth').checked;
+
+        // Example: fetch from backend (replace with your API endpoint)
+        // fetch('http://localhost:5000/search-trains', {
+        //     method: 'POST',
+        //     headers: { 'Content-Type': 'application/json' },
+        //     body: JSON.stringify({ origin, destination, jDate, journeyClass, journeyQuota, flexDate, availableBerth })
+        // })
+        // .then(res => res.json())
+        // .then(data => showResults(data.trains))
+        // .catch(() => trainResults.innerHTML = '<div class="text-red-600">Server error. Try again later.</div>');
+
+        // For demo, show static results
+        showResults([
+            { number: '12345', name: 'Rajdhani Express', dep: '10:00', arr: '18:00', class: journeyClass, quota: journeyQuota, available: 'Yes' },
+            { number: '54321', name: 'Shatabdi Express', dep: '12:00', arr: '20:00', class: journeyClass, quota: journeyQuota, available: 'No' }
+        ]);
+    });
+
+    function showResults(trains) {
+        if (!trains.length) {
+            trainResults.innerHTML = '<div class="text-red-600 text-center">No trains found for your search.</div>';
+            return;
+        }
+        let html = `
+            <h3 class="text-xl font-bold text-red-600 mb-4 text-center">Train Search Results</h3>
+            <table class="w-full border border-red-200 rounded-lg bg-white">
+                <thead>
+                    <tr class="bg-red-100">
+                        <th class="py-2 px-2">Train No.</th>
+                        <th class="py-2 px-2">Train Name</th>
+                        <th class="py-2 px-2">Departure</th>
+                        <th class="py-2 px-2">Arrival</th>
+                        <th class="py-2 px-2">Class</th>
+                        <th class="py-2 px-2">Quota</th>
+                        <th class="py-2 px-2">Available</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    ${trains.map(train => `
+                        <tr>
+                            <td class="py-2 px-2">${train.number}</td>
+                            <td class="py-2 px-2">${train.name}</td>
+                            <td class="py-2 px-2">${train.dep}</td>
+                            <td class="py-2 px-2">${train.arr}</td>
+                            <td class="py-2 px-2">${train.class}</td>
+                            <td class="py-2 px-2">${train.quota}</td>
+                            <td class="py-2 px-2">${train.available}</td>
+                        </tr>
+                    `).join('')}
+                </tbody>
+            </table>
+        `;
+        trainResults.innerHTML = html;
+    }
+    </script>
+</body>
+</html>

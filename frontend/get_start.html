@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History of Indian Railways and IRCTC</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-blue-200 to-blue-500 min-h-screen flex flex-col">
+    <header class="bg-white shadow-md">
+        <div class="flex items-center justify-between px-6 py-4">
+            <img src="https://www.irctc.co.in/nget/assets/images/logo.png" alt="Indian Railways Logo" class="h-16">
+            <h1 class="text-2xl font-bold text-[#1b2a4e]">History of Indian Railways and IRCTC</h1>
+            <button id="menuBtn" class="p-2 border border-gray-200 rounded hover:bg-gray-100 focus:outline-none">
+                <svg class="h-7 w-7 text-gray-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <rect x="4" y="7" width="16" height="2" rx="1" fill="currentColor"/>
+                    <rect x="4" y="11" width="16" height="2" rx="1" fill="currentColor"/>
+                    <rect x="4" y="15" width="16" height="2" rx="1" fill="currentColor"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <div class="flex flex-grow">
+        <!-- Side Navigation Drawer -->
+        <div id="sideNav" class="fixed top-0 left-0 h-full w-64 bg-white shadow-2xl z-50 transform -translate-x-full transition-transform duration-300 ease-in-out">
+            <div class="flex flex-col h-full">
+                <div class="flex justify-end p-4">
+                    <button id="closeNav" class="text-gray-500 hover:text-red-600 text-3xl font-bold focus:outline-none">&times;</button>
+                </div>
+                <nav class="flex-1 overflow-y-auto">
+                    <ul class="space-y-1 text-[#1b2a4e] font-semibold text-base px-6">
+                        <li><a href="irctc_history.html" class="flex items-center py-2 border-b border-gray-200">History</a></li>
+                        <li><a href="irctc_services.html" class="flex items-center py-2 border-b border-gray-200">Services</a></li>
+                        <li><a href="irctc_booking.html" class="flex items-center py-2 border-b border-gray-200">Booking</a></li>
+                        <li><a href="irctc_contact.html" class="flex items-center py-2 border-b border-gray-200">Contact Us</a></li>
+                        <li><a href="irctc_faq.html" class="flex items-center py-2 border-b border-gray-200">FAQs</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+        <div class="flex-grow ml-64 p-6">
+            <section class="bg-white rounded-lg shadow-lg p-6 mb-6">
+                <h2 class="text-xl font-bold mb-4">History of Indian Railways</h2>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Indian_Railways_Logo.svg/1200px-Indian_Railways_Logo.svg.png" alt="Indian Railways Logo" class="w-full h-48 object-cover rounded mb-4">
+                <p class="mb-4">The Indian Railways is one of the largest railway networks in the world, with a rich history dating back to the 19th century. The first passenger train ran from Bombay to Thane on April 16, 1853, marking the beginning of a new era in transportation in India.</p>
+                <p class="mb-4">Over the years, Indian Railways has undergone significant transformations, including the introduction of steam locomotives, electric trains, and high-speed rail services. It has played a crucial role in the economic development of the country by connecting remote areas and facilitating trade.</p>
+            </section>
+
+            <section class="bg-white rounded-lg shadow-lg p-6 mb-6">
+                <h2 class="text-xl font-bold mb-4">IRCTC Overview</h2>
+                <img src="https://www.irctc.co.in/nget/assets/images/irctc-logo.png" alt="IRCTC Logo" class="w-full h-48 object-cover rounded mb-4">
+                <p class="mb-4">The Indian Railway Catering and Tourism Corporation (IRCTC) was established in 1999 to provide catering, tourism, and online ticketing services for Indian Railways. It revolutionized the way passengers book train tickets, making the process more accessible and convenient.</p>
+                <p class="mb-4">IRCTC has introduced various services, including e-catering, online booking of hotels, and tourism packages, enhancing the travel experience for millions of passengers.</p>
+            </section>
+
+            <section class="bg-white rounded-lg shadow-lg p-6 mb-6">
+                <h2 class="text-xl font-bold mb-4">Recent Developments</h2>
+                <ul class="list-disc list-inside">
+                    <li>Introduction of the IRCTC Rail Connect app for seamless ticket booking.</li>
+                    <li>Launch of premium trains like Vande Bharat Express for faster travel.</li>
+                    <li>Implementation of modern technologies for better customer service and safety.</li>
+                    <li>Expansion of the railway network to connect underserved regions.</li>
+                    <li>Focus on sustainability with initiatives like solar-powered trains.</li>
+                </ul>
+            </section>
+        </div>
+    </div>
+
+    <footer class="bg-white text-center py-4">
+        <p class="text-gray-600">© 2023 Indian Railways. All rights reserved.</p>
+    </footer>
+
+    <div id="navOverlay" class="fixed inset-0 bg-black bg-opacity-30 z-40 hidden"></div>
+
+    <script>
+        // Side nav open/close logic
+        const menuBtn = document.getElementById('menuBtn');
+        const sideNav = document.getElementById('sideNav');
+        const closeNav = document.getElementById('closeNav');
+        const navOverlay = document.getElementById('navOverlay');
+
+        menuBtn.addEventListener('click', () => {
+            sideNav.classList.remove('-translate-x-full');
+            navOverlay.classList.remove('hidden');
+        });
+        closeNav.addEventListener('click', () => {
+            sideNav.classList.add('-translate-x-full');
+            navOverlay.classList.add('hidden');
+        });
+        navOverlay.addEventListener('click', () => {
+            sideNav.classList.add('-translate-x-full');
+            navOverlay.classList.add('hidden');
+        });
+    </script>
+</body>
+</html>
