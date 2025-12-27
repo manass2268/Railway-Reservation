@@ -1168,6 +1168,10 @@
     "station_code": "JSG"
   },
   {
+    "station_name": "JHINJHAK",
+    "station_code": "JJK"
+  },
+  {
     "station_name": "JIND",
     "station_code": "JIND"
   },
@@ -2118,10 +2122,6 @@
   {
     "station_name": "NEW COOCHBEHAR",
     "station_code": "NCB"
-  },
-  {
-    "station_name": "NEW DELHI",
-    "station_code": "NDLS"
   },
   {
     "station_name": "NEW FARAKKA",

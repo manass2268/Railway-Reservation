@@ -8,31 +8,19 @@
     <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
     <style>
         body { font-family: 'Poppins', sans-serif; background: #f8fafc; }
-        .autocomplete-list { position: absolute; z-index: 10; background: #fff; border: 1px solid #e21d25; border-radius: 8px; max-height: 180px; overflow-y: auto; width: 100%; }
-        .autocomplete-item { padding: 8px 12px; cursor: pointer; }
-        .autocomplete-item:hover { background: #ffeaea; }
+        .autocomplete-list { position: absolute; z-index: 9999; background: #fff; border: 1px solid #e2e8f0; border-radius: 6px; max-height: 220px; overflow-y: auto; width:100%; box-shadow:0 6px 18px rgba(0,0,0,0.08);}
+        .autocomplete-item { padding: 8px 12px; cursor: pointer; font-size:14px; color:#0b3b6f; }
+        .autocomplete-item:hover, .autocomplete-item.active { background:#ffeaea; }
         .form-label { font-weight: 600; color: #e21d25; margin-bottom: 4px; display: block; }
         .form-input, .form-select { width: 100%; padding: 8px; border-radius: 6px; border: 1px solid #e2e8f0; margin-bottom: 8px; }
         .form-btn { background: #e21d25; color: #fff; padding: 10px 0; border-radius: 6px; width: 100%; font-weight: 600; font-size: 18px; transition: background 0.2s; }
         .form-btn:hover { background: #b71c1c; }
         .option-row { display: flex; gap: 24px; margin-bottom: 24px; justify-content: center; }
-        .option-btn {
-            background: #fff;
-            color: #e21d25;
-            border: 2px solid #e21d25;
-            border-radius: 6px;
-            padding: 10px 32px;
-            font-weight: 600;
-            font-size: 18px;
-            cursor: pointer;
-            transition: background 0.2s, color 0.2s;
-        }
-        .option-btn.active, .option-btn:hover {
-            background: #e21d25;
-            color: #fff;
-        }
+        .option-btn { background: #fff; color: #e21d25; border: 2px solid #e21d25; border-radius: 6px; padding: 10px 32px; font-weight: 600; font-size: 18px; cursor: pointer; transition: background 0.2s, color 0.2s; }
+        .option-btn.active, .option-btn:hover { background: #e21d25; color: #fff; }
         .hidden { display: none; }
         #map { height: 500px; width: 100%; border-radius: 8px; border: 1px solid #ccc; margin-top: 20px; }
+        .field-with-list { position: relative; }
     </style>
 </head>
 <body>
@@ -41,18 +29,19 @@
             <h2 class="text-2xl font-bold text-red-600 mb-6 text-center">IRCTC Dashboard</h2>
             <div class="option-row">
                 <button id="bookOption" class="option-btn active">Book Train Ticket</button>
-                <button id="liveOption" class="option-btn">Live Train Running Status</button>
+                <button id="liveOption" class="option-btn">Live Train Running between Station</button>
                 <button id="mapOption" class="option-btn">Live Train Map</button>
             </div>
+
             <!-- Book Train Ticket Form -->
             <form id="trainSearchForm" autocomplete="off">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div class="relative">
+                    <div class="relative field-with-list">
                         <label class="form-label" for="origin">From</label>
                         <input type="text" id="origin" name="origin" class="form-input" placeholder="Enter From Station" required>
                         <div id="originList" class="autocomplete-list hidden"></div>
                     </div>
-                    <div class="relative">
+                    <div class="relative field-with-list">
                         <label class="form-label" for="destination">To</label>
                         <input type="text" id="destination" name="destination" class="form-input" placeholder="Enter To Station" required>
                         <div id="destinationList" class="autocomplete-list hidden"></div>
@@ -77,17 +66,18 @@
                 <button type="submit" class="form-btn mt-6">Search Trains</button>
             </form>
             <div id="trainResults" class="mt-8 max-w-2xl w-full"></div>
+
             <!-- Live Train Running Status Form -->
             <form id="liveStatusForm" class="hidden" autocomplete="off">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div class="relative">
+                    <div class="relative field-with-list">
                         <label class="form-label" for="liveOrigin">From</label>
-                        <input type="text" id="liveOrigin" name="liveOrigin" class="form-input" placeholder="Enter From Station" required>
+                        <input type="text" id="liveOrigin" name="liveOrigin" class="form-input" placeholder="Station name or code" required>
                         <div id="liveOriginList" class="autocomplete-list hidden"></div>
                     </div>
-                    <div class="relative">
+                    <div class="relative field-with-list">
                         <label class="form-label" for="liveDestination">To</label>
-                        <input type="text" id="liveDestination" name="liveDestination" class="form-input" placeholder="Enter To Station" required>
+                        <input type="text" id="liveDestination" name="liveDestination" class="form-input" placeholder="Station name or code" required>
                         <div id="liveDestinationList" class="autocomplete-list hidden"></div>
                     </div>
                     <div>
@@ -98,18 +88,26 @@
                 <button type="submit" class="form-btn mt-6">Check Live Status</button>
             </form>
             <div id="liveResults" class="mt-8 max-w-2xl w-full"></div>
+
             <!-- Live Train Map Section -->
             <div id="mapSection" class="hidden mt-8 max-w-2xl w-full">
                 <h2 class="text-xl font-bold text-red-600 mb-4 text-center">Live Train Tracker (Map)</h2>
-                <div id="mapControls" class="mb-4 flex gap-4 justify-center">
-                    <input type="text" id="mapSource" placeholder="Source Station" class="form-input" style="max-width:180px;">
-                    <input type="text" id="mapDestination" placeholder="Destination Station" class="form-input" style="max-width:180px;">
-                    <select id="mapDate" class="form-select" style="max-width:180px;"></select>
+                <div id="mapControls" class="mb-4 flex gap-4 justify-center flex-wrap">
+                    <div class="relative field-with-list" style="max-width:220px;">
+                        <input type="text" id="mapSource" placeholder="Source Station" class="form-input">
+                        <div id="mapSourceList" class="autocomplete-list hidden"></div>
+                    </div>
+                    <div class="relative field-with-list" style="max-width:220px;">
+                        <input type="text" id="mapDestination" placeholder="Destination Station" class="form-input">
+                        <div id="mapDestinationList" class="autocomplete-list hidden"></div>
+                    </div>
+                    <select id="mapDate" class="form-select" style="max-width:220px;"></select>
                     <button id="btnTrack" class="form-btn" style="max-width:180px;">Track Trains</button>
                 </div>
                 <div id="map"></div>
             </div>
         </div>
+
         <footer class="bg-gray-800 text-white py-8 mt-10 max-w-2xl mx-auto w-full">
             <div class="container mx-auto px-4 text-center">
                 <img src="https://www.irctc.co.in/nget/assets/images/secondry-logo.png" alt="Indian Railways official logo" class="h-10 mx-auto">
@@ -119,59 +117,121 @@
             </div>
         </footer>
     </div>
+
     <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
     <script>
-    let stations = [];
+    // load station list (pdf.json)
+    let stations = []; // array of {station_name, station_code, label}
     fetch('../backend/pdf.json')
       .then(res => res.json())
       .then(data => {
-        stations = data.map(st => `${st.station_name} (${st.station_code})`);
-        showAutocomplete('origin', 'originList');
-        showAutocomplete('destination', 'destinationList');
-        showAutocomplete('liveOrigin', 'liveOriginList');
-        showAutocomplete('liveDestination', 'liveDestinationList');
-        showAutocomplete('mapSource', null);
-        showAutocomplete('mapDestination', null);
-      });
+        stations = data.map(s => ({
+          station_name: (s.station_name||'').trim(),
+          station_code: (s.station_code||'').trim(),
+          label: `${(s.station_name||'').trim()} (${(s.station_code||'').trim()})`
+        }));
+        // initialize autocompletes for relevant inputs
+        initAutocomplete('origin','originList');
+        initAutocomplete('destination','destinationList');
+        initAutocomplete('liveOrigin','liveOriginList');
+        initAutocomplete('liveDestination','liveDestinationList');
+        initAutocomplete('mapSource','mapSourceList');
+        initAutocomplete('mapDestination','mapDestinationList');
+      })
+      .catch(()=> { /* ignore load error */ });
 
-    function showAutocomplete(inputId, listId) {
+    // advanced autocomplete: matches by name or code, keyboard support
+    function initAutocomplete(inputId, listId) {
         const input = document.getElementById(inputId);
-        if (!input) return;
-        let list = listId ? document.getElementById(listId) : null;
-        input.addEventListener('input', function() {
-            const val = input.value.trim().toLowerCase();
-            if (!list) return;
-            if (val.length < 1) {
-                list.innerHTML = '';
-                list.classList.add('hidden');
+        const list = document.getElementById(listId);
+        if (!input || !list) return;
+        let activeIndex = -1;
+        input.addEventListener('input', onInput);
+        input.addEventListener('keydown', onKeyDown);
+        document.addEventListener('click', (e) => {
+            if (!input.contains(e.target) && !list.contains(e.target)) hideList();
+        });
+
+        function onInput() {
+            const q = input.value.trim().toLowerCase();
+            if (!q) { hideList(); return; }
+            // match station_code startsWith or station_name contains
+            const matches = stations.filter(s =>
+                s.station_code.toLowerCase().startsWith(q) ||
+                s.station_name.toLowerCase().includes(q) ||
+                s.label.toLowerCase().includes(q)
+            ).slice(0, 40);
+            if (matches.length === 0) {
+                list.innerHTML = `<div class="autocomplete-item">No station found</div>`;
+                list.classList.remove('hidden');
                 return;
             }
-            const filtered = stations.filter(st => st.toLowerCase().includes(val));
-            if (filtered.length === 0) {
-                list.innerHTML = '<div class="autocomplete-item">No station found</div>';
-            } else {
-                list.innerHTML = filtered.map(st => `<div class="autocomplete-item">${st}</div>`).join('');
-            }
+            list.innerHTML = matches.map((s, idx) => {
+                // highlight match
+                const lname = s.label;
+                const reg = new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'ig');
+                const highlighted = lname.replace(reg, m => `<strong style="color:#b71c1c">${m}</strong>`);
+                return `<div class="autocomplete-item" data-index="${idx}" data-label="${escapeHtml(s.label)}">${highlighted}</div>`;
+            }).join('');
+            activeIndex = -1;
             list.classList.remove('hidden');
-        });
-        if (list) {
-            list.addEventListener('click', function(e) {
-                if (e.target.classList.contains('autocomplete-item')) {
-                    input.value = e.target.textContent;
-                    list.classList.add('hidden');
-                }
-            });
-            document.addEventListener('click', function(e) {
-                if (!input.contains(e.target) && !list.contains(e.target)) {
-                    list.classList.add('hidden');
-                }
+
+            // click selection
+            list.querySelectorAll('.autocomplete-item').forEach(item => {
+                item.addEventListener('click', () => {
+                    input.value = item.getAttribute('data-label');
+                    hideList();
+                    input.dispatchEvent(new Event('change'));
+                });
             });
         }
+
+        function onKeyDown(e) {
+            const items = Array.from(list.querySelectorAll('.autocomplete-item'));
+            if (list.classList.contains('hidden')) return;
+            if (e.key === 'ArrowDown') {
+                e.preventDefault();
+                activeIndex = Math.min(activeIndex + 1, items.length - 1);
+                updateActive(items);
+            } else if (e.key === 'ArrowUp') {
+                e.preventDefault();
+                activeIndex = Math.max(activeIndex - 1, 0);
+                updateActive(items);
+            } else if (e.key === 'Enter') {
+                e.preventDefault();
+                if (activeIndex >= 0 && items[activeIndex]) {
+                    items[activeIndex].click();
+                }
+            } else if (e.key === 'Escape') {
+                hideList();
+            }
+        }
+
+        function updateActive(items) {
+            items.forEach(it => it.classList.remove('active'));
+            if (activeIndex >= 0 && items[activeIndex]) {
+                items[activeIndex].classList.add('active');
+                // ensure visible
+                const el = items[activeIndex];
+                const rect = el.getBoundingClientRect();
+                const parentRect = list.getBoundingClientRect();
+                if (rect.bottom > parentRect.bottom) el.scrollIntoView(false);
+                if (rect.top < parentRect.top) el.scrollIntoView();
+            }
+        }
+
+        function hideList() {
+            list.classList.add('hidden');
+            activeIndex = -1;
+        }
     }
+
+    function escapeHtml(s){ return s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
 
     // Fill date dropdowns for last 5 days (today, yesterday, etc.)
     function fillDateOptions(selectId) {
         const select = document.getElementById(selectId);
+        if (!select) return;
         select.innerHTML = '';
         const today = new Date();
         for (let i = 0; i < 5; i++) {
@@ -188,7 +248,7 @@
     fillDateOptions('liveDate');
     fillDateOptions('mapDate');
 
-    // Option toggle logic
+    // UI toggles
     const bookOption = document.getElementById('bookOption');
     const liveOption = document.getElementById('liveOption');
     const mapOption = document.getElementById('mapOption');
@@ -198,53 +258,17 @@
     const liveResults = document.getElementById('liveResults');
     const mapSection = document.getElementById('mapSection');
 
-    bookOption.onclick = function() {
-        bookOption.classList.add('active');
-        liveOption.classList.remove('active');
-        mapOption.classList.remove('active');
-        trainSearchForm.classList.remove('hidden');
-        trainResults.classList.remove('hidden');
-        liveStatusForm.classList.add('hidden');
-        liveResults.classList.add('hidden');
-        mapSection.classList.add('hidden');
-    };
-    liveOption.onclick = function() {
-        liveOption.classList.add('active');
-        bookOption.classList.remove('active');
-        mapOption.classList.remove('active');
-        trainSearchForm.classList.add('hidden');
-        trainResults.classList.add('hidden');
-        liveStatusForm.classList.remove('hidden');
-        liveResults.classList.remove('hidden');
-        mapSection.classList.add('hidden');
-    };
-    mapOption.onclick = function() {
-        mapOption.classList.add('active');
-        bookOption.classList.remove('active');
-        liveOption.classList.remove('active');
-        trainSearchForm.classList.add('hidden');
-        trainResults.classList.add('hidden');
-        liveStatusForm.classList.add('hidden');
-        liveResults.classList.add('hidden');
-        mapSection.classList.remove('hidden');
-    };
+    bookOption.onclick = () => { bookOption.classList.add('active'); liveOption.classList.remove('active'); mapOption.classList.remove('active'); trainSearchForm.classList.remove('hidden'); trainResults.classList.remove('hidden'); liveStatusForm.classList.add('hidden'); liveResults.classList.add('hidden'); mapSection.classList.add('hidden'); };
+    liveOption.onclick = () => { liveOption.classList.add('active'); bookOption.classList.remove('active'); mapOption.classList.remove('active'); trainSearchForm.classList.add('hidden'); trainResults.classList.add('hidden'); liveStatusForm.classList.remove('hidden'); liveResults.classList.remove('hidden'); mapSection.classList.add('hidden'); };
+    mapOption.onclick = () => { mapOption.classList.add('active'); bookOption.classList.remove('active'); liveOption.classList.remove('active'); trainSearchForm.classList.add('hidden'); trainResults.classList.add('hidden'); liveStatusForm.classList.add('hidden'); liveResults.classList.add('hidden'); mapSection.classList.remove('hidden'); };
 
-    // Book Train Ticket Form submit (dummy)
-    trainSearchForm.onsubmit = function(e) {
-        e.preventDefault();
-        trainResults.innerHTML = `<div class="text-center text-green-700 font-bold">Train search results will appear here.</div>`;
-    };
-
-    // Live Train Running Status Form submit (connects to live Running.php)
+    // Live status fetch
     liveStatusForm.onsubmit = function(e) {
         e.preventDefault();
         const source = document.getElementById('liveOrigin').value.trim();
         const destination = document.getElementById('liveDestination').value.trim();
         const date = document.getElementById('liveDate').value;
-        if (!source || !destination || !date) {
-            liveResults.innerHTML = `<div class="text-center text-red-600 font-bold">Please fill all fields.</div>`;
-            return;
-        }
+        if (!source || !destination || !date) { liveResults.innerHTML = `<div class="text-center text-red-600 font-bold">Please fill all fields.</div>`; return; }
         liveResults.innerHTML = `<div class="text-center text-blue-700 font-bold">Fetching live train running status...</div>`;
         fetch(`../backend/live Running.php?source=${encodeURIComponent(source)}&destination=${encodeURIComponent(destination)}&date=${encodeURIComponent(date)}`)
             .then(res => res.json())
@@ -267,7 +291,7 @@
             });
     };
 
-    // Live Train Map Section (connects to live Running.php and shows on Leaflet map)
+    // Map section logic (same as earlier)
     let map = L.map('map').setView([20.5937, 78.9629], 5);
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(map);
     let routeLayer = L.layerGroup().addTo(map);
@@ -303,10 +327,10 @@
         }
         data.trains.forEach(train => {
             const latlngs = [];
-            train.route.forEach(st => {
+            (train.route || []).forEach(st => {
                 if (st.lat && st.lng) {
                     L.circleMarker([parseFloat(st.lat), parseFloat(st.lng)], {radius:6,color:'blue'})
-                        .bindPopup(`<b>${st.station_name}</b><br>Sch Arr: ${st.scheduled_arrival}<br>Sch Dep: ${st.scheduled_departure}`)
+                        .bindPopup(`<b>${st.station_name}</b><br>Sch Arr: ${st.scheduled_arrival || ''}<br>Sch Dep: ${st.scheduled_departure || ''}`)
                         .addTo(routeLayer);
                     latlngs.push([parseFloat(st.lat), parseFloat(st.lng)]);
                 }
@@ -317,7 +341,7 @@
                     iconUrl: 'https://cdn-icons-png.flaticon.com/512/61/61231.png',
                     iconSize: [32,32]
                 })}).addTo(routeLayer)
-                    .bindPopup(`<b>${train.train_name} (${train.train_number})</b><br>Current: ${train.current_status}`);
+                    .bindPopup(`<b>${train.train_name} (${train.train_number})</b><br>Current: ${train.current_status || ''}`);
             }
         });
     }
